@@ -61,6 +61,11 @@ jobs:
           $pdb = Get-ChildItem $dir -Recurse -Filter *.pdb
           if ($pdb) { $fail += "pdb present: $($pdb.Name -join ', ')" }
 
+          # exe 的版本必須與標籤一致
+          $want = $env:TAG.TrimStart('v')
+          $got = (Get-Item "$dir/iCatchReadOnlyViewer.exe").VersionInfo.ProductVersion
+          if (-not $got.StartsWith($want)) { $fail += "version mismatch: tag $want, exe $got" }
+
           if ($fail) { $fail | ForEach-Object { Write-Error $_ }; exit 1 }
           Write-Host 'Publish folder checks passed.'
 

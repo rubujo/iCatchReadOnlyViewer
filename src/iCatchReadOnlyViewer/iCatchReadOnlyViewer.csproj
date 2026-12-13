@@ -18,6 +18,14 @@
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
     <NeutralLanguage>zh-Hant</NeutralLanguage>
     <DebugType>embedded</DebugType>
+    <Version>0.0.1</Version>
+    <Authors>rubujo</Authors>
+    <Company>rubujo</Company>
+    <Product>iCatch Read-Only Viewer (Unofficial)</Product>
+    <AssemblyTitle>iCatch DVR Read-Only Viewer (Unofficial)</AssemblyTitle>
+    <Description>Unofficial read-only viewer for iCatch-format DVR hard drives. Not affiliated with iCatch.</Description>
+    <Copyright>CC0 1.0 Universal (public domain dedication)</Copyright>
+    <RepositoryUrl>https://github.com/rubujo/iCatchReadOnlyViewer</RepositoryUrl>
   </PropertyGroup>
 
   <ItemGroup>
