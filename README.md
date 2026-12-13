@@ -39,13 +39,13 @@ Windows 10 / 11（x64）桌面程式，.NET 11 + WinForms，介面語言為正�
 在**接有該硬碟的 Linux 主機**（例如 PVE）上執行 `tools/gen_candidates_tsv.py`（Python 3，只用標準函式庫）：
 
 ```bash
-blockdev --setro /dev/sdc          # 必須先把硬碟設為唯讀，否則腳本拒絕執行
+blockdev --setro /dev/sdc          # 必須先把硬碟設為唯讀，否則指令碼拒絕執行
 python3 tools/gen_candidates_tsv.py /dev/sdc /var/tmp/candidates.tsv
 ```
 
 兩個參數依序為裝置與輸出檔，預設分別是 `/dev/sdc` 與 `/var/tmp/candidates.tsv`。完成後把輸出檔複製到 Windows，用程式的「開啟 .img / .json / .tsv」載入。
 
-腳本做的事：
+指令碼做的事：
 
 1. 檢查 `blockdev --getro` 為 1（唯讀），否則中止。
 2. 讀取前 16 MiB 的索引區，取得**已有索引**的小時。
@@ -53,7 +53,7 @@ python3 tools/gen_candidates_tsv.py /dev/sdc /var/tmp/candidates.tsv
 4. 時間以視訊記錄的微秒時間戳為準；所屬小時**不在索引內**的記錄才會輸出，`reason` 固定為 `absent_hour`。
 5. 同一區塊內，相同「小時 × 攝影機 × 編碼 × 解析度 × fps」合併成一列，因此同一小時通常有多列（跨越多個區塊時每個區塊一列）；匯入時會再合併。
 
-這會**循序讀取整顆硬碟**，耗時取決於硬碟容量與速度；執行中每處理 64 個區塊印出一次進度百分比。腳本只讀取來源、只寫入輸出檔。
+這會**循序讀取整顆硬碟**，耗時取決於硬碟容量與速度；執行中每處理 64 個區塊印出一次進度百分比。指令碼只讀取來源、只寫入輸出檔。
 
 ### 欄位
 
@@ -145,4 +145,4 @@ python3 tools/measure_group_sizes.py /dev/sdc --limit-gib 50      # 先抽樣前
 python3 tools/measure_group_sizes.py disk.img --tsv lost.tsv      # 整個映像，另輸出被漏掉的群組清單
 ```
 
-腳本只讀取、不寫入；已用映像檔測試，Linux 區塊裝置與 Windows 實體磁碟（`\\.\PhysicalDriveN`，需系統管理員）用同樣的讀取方式但尚未實測；Linux 區塊裝置必須已設為唯讀（`blockdev --setro`）。輸出包含群組大小分布、會被漏掉的群組數、完全沒被收錄的小時數與最大的 10 個群組。若「最大群組」小於 2 MiB，就不會有任何漏掉。
+指令碼只讀取、不寫入；已用映像檔測試，Linux 區塊裝置與 Windows 實體磁碟（`\\.\PhysicalDriveN`，需系統管理員）用同樣的讀取方式但尚未實測；Linux 區塊裝置必須已設為唯讀（`blockdev --setro`）。輸出包含群組大小分布、會被漏掉的群組數、完全沒被收錄的小時數與最大的 10 個群組。若「最大群組」小於 2 MiB，就不會有任何漏掉。

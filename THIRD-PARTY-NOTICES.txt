@@ -17,12 +17,12 @@ Copyright (C) VideoLAN and contributors. https://www.videolan.org/
 （LGPL 2.1 或更新版本）。LibVLCSharp 為其 .NET 繫結（LGPL 2.1 或更新版本）。
 這些元件以獨立檔案、動態載入方式使用，未經修改；您可以自行以相容版本替換它們。
 
-VLC 官方的 LibVLC 套件另含少數 GPL 授權的外掛（例如 x264 編碼器、Lua 腳本引擎、HLS/DASH 解多工等）。
+VLC 官方的 LibVLC 套件另含少數 GPL 授權的外掛（例如 x264 編碼器、Lua 指令碼引擎、HLS/DASH 解多工等）。
 本程式只做播放，用不到它們，因此發布時已排除下列檔案（plugins\ 下）與 lua\ 資料夾，不隨程式散佈：
   codec\libx26410b_plugin.dll, access\libcdda_plugin.dll, access\libdcp_plugin.dll,
   access\librtp_plugin.dll, access\libsftp_plugin.dll, access_output\libaccess_output_livehttp_plugin.dll,
   audio_filter\libdolby_surround_decoder_plugin.dll, audio_filter\libheadphone_channel_mixer_plugin.dll,
-  spu\libremoteosd_plugin.dll, demux\libadaptive_plugin.dll, lua\liblua_plugin.dll, lua\ 腳本資料夾。
+  spu\libremoteosd_plugin.dll, demux\libadaptive_plugin.dll, lua\liblua_plugin.dll, lua\ 指令碼資料夾。
 此判斷依據各檔案內嵌的授權文字，並非逐一的法律審查；libvlccore.dll 內含 VLC 授權說明字串（提及 GPL），
 但 libvlccore 與 libvlc 本身依 VideoLAN 公告為 LGPL 2.1 或更新版。
 

@@ -1,0 +1,86 @@
+name: Release
+
+# 推送 vX.Y.Z 標籤時建置、測試、發布，並建立「草稿」Release。
+# 草稿不會公開；請到 GitHub 的 Releases 頁面檢查附件與說明後，自行按下 Publish。
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+
+permissions:
+  contents: write   # 僅用於建立 Release（此 workflow 只由標籤觸發）
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 11.0.x
+
+      - name: Build and test
+        run: |
+          dotnet build iCatchReadOnlyViewer.slnx -c Release
+          dotnet test iCatchReadOnlyViewer.slnx -c Release --no-build
+
+      - name: Publish (self-contained, ReadyToRun)
+        run: |
+          $version = $env:TAG.TrimStart('v')
+          dotnet publish src/iCatchReadOnlyViewer/iCatchReadOnlyViewer.csproj -p:PublishProfile=win-x64-scd-r2r -p:Version=$version
+
+      - name: Verify license-related contents of the publish folder
+        shell: pwsh
+        run: |
+          $dir = 'artifacts/publish/win-x64'
+          $fail = @()
+
+          # 隨附授權文件
+          foreach ($f in 'THIRD-PARTY-NOTICES.txt', 'LICENSE.txt') {
+            if (-not (Test-Path "$dir/$f")) { $fail += "missing: $f" }
+          }
+
+          # GPL 外掛必須已排除（清單與 csproj 的 VlcWindowsX64ExcludeFiles 一致）
+          $excluded = @(
+            'plugins/codec/libx26410b_plugin.dll', 'plugins/access/libcdda_plugin.dll',
+            'plugins/access/libdcp_plugin.dll', 'plugins/access/librtp_plugin.dll',
+            'plugins/access/libsftp_plugin.dll', 'plugins/access_output/libaccess_output_livehttp_plugin.dll',
+            'plugins/audio_filter/libdolby_surround_decoder_plugin.dll',
+            'plugins/audio_filter/libheadphone_channel_mixer_plugin.dll',
+            'plugins/spu/libremoteosd_plugin.dll', 'plugins/demux/libadaptive_plugin.dll',
+            'plugins/lua/liblua_plugin.dll')
+          foreach ($e in $excluded) {
+            if (Test-Path "$dir/libvlc/win-x64/$e") { $fail += "GPL plugin present: $e" }
+          }
+          if (Test-Path "$dir/libvlc/win-x64/lua") { $fail += 'lua folder present' }
+
+          # 不得散佈除錯符號
+          $pdb = Get-ChildItem $dir -Recurse -Filter *.pdb
+          if ($pdb) { $fail += "pdb present: $($pdb.Name -join ', ')" }
+
+          if ($fail) { $fail | ForEach-Object { Write-Error $_ }; exit 1 }
+          Write-Host 'Publish folder checks passed.'
+
+      - name: Package and checksum
+        shell: pwsh
+        run: |
+          $name = "iCatchReadOnlyViewer-$($env:TAG)-win-x64"
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Compress-Archive -Path 'artifacts/publish/win-x64/*' -DestinationPath "dist/$name.zip" -CompressionLevel Optimal
+          $hash = (Get-FileHash "dist/$name.zip" -Algorithm SHA256).Hash.ToLower()
+          "$hash  $name.zip" | Out-File "dist/SHA256SUMS.txt" -Encoding ascii
+          Get-Content dist/SHA256SUMS.txt
+
+      - name: Create draft release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create $env:TAG `
+            --draft --verify-tag `
+            --title "iCatchReadOnlyViewer $($env:TAG) (unofficial)" `
+            --notes-file .github/release-notes.md --generate-notes `
+            dist/*.zip dist/SHA256SUMS.txt

@@ -494,3 +494,4 @@ libvlc/
 
 # 由 Codex 產生的範例／參考檔案，不屬於專案
 /ref/
+/dist/
