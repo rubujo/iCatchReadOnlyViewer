@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_grpStep2.Text" xml:space="preserve">
+    <value>步驟 2：選擇遠端磁碟（由上方偵測自動帶入，或手動填寫）</value>
+  </data>
+  <data name="_lblDisks.Text" xml:space="preserve">
+    <value>偵測到的磁碟:</value>
+  </data>
+  <data name="_lblDev.Text" xml:space="preserve">
+    <value>裝置路徑:</value>
+  </data>
+  <data name="_txtDev.PlaceholderText" xml:space="preserve">
+    <value>例如 /dev/sdd（可由上方偵測自動帶入）</value>
+  </data>
+  <data name="_lblModel.Text" xml:space="preserve">
+    <value>核對型號:</value>
+  </data>
+  <data name="_txtModel.PlaceholderText" xml:space="preserve">
+    <value>例如 TOSHIBA HDWT840（可留空）</value>
+  </data>
+  <data name="_grpStep1.Text" xml:space="preserve">
+    <value>步驟 1：連線與身份驗證</value>
+  </data>
+  <data name="_lblProfile.Text" xml:space="preserve">
+    <value>設定檔:</value>
+  </data>
+  <data name="_btnSaveProfile.Text" xml:space="preserve">
+    <value>儲存</value>
+  </data>
+  <data name="_btnDeleteProfile.Text" xml:space="preserve">
+    <value>刪除</value>
+  </data>
+  <data name="_lblHost.Text" xml:space="preserve">
+    <value>SSH 主機:</value>
+  </data>
+  <data name="_lblUser.Text" xml:space="preserve">
+    <value>帳號:</value>
+  </data>
+  <data name="_txtTarget.PlaceholderText" xml:space="preserve">
+    <value>例如 192.168.1.100 或 host:2222</value>
+  </data>
+  <data name="_btnProbe.Text" xml:space="preserve">
+    <value>1. 連線並偵測磁碟 ▶</value>
+  </data>
+  <data name="_lblAuth.Text" xml:space="preserve">
+    <value>驗證方式:</value>
+  </data>
+  <data name="_lblKey.Text" xml:space="preserve">
+    <value>私鑰檔案:</value>
+  </data>
+  <data name="_txtKeyPath.PlaceholderText" xml:space="preserve">
+    <value>例如 C:\Users\...\.ssh\id_ed25519 或 .pem</value>
+  </data>
+  <data name="_btnBrowseKey.Text" xml:space="preserve">
+    <value>瀏覽...</value>
+  </data>
+  <data name="_lblPwd.Text" xml:space="preserve">
+    <value>密碼 / 私鑰密碼:</value>
+  </data>
+  <data name="_chkShowPwd.Text" xml:space="preserve">
+    <value>顯示</value>
+  </data>
+  <data name="_chkRememberPwd.Text" xml:space="preserve">
+    <value>記住密碼 (DPAPI 本機加密)</value>
+  </data>
+  <data name="_lblHint.Text" xml:space="preserve">
+    <value>步驟 1：填寫 SSH 主機、帳號與驗證方式後，按「1. 連線並偵測磁碟 ▶」（或按 Enter）。</value>
+  </data>
+  <data name="_btnCancel.Text" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="_btnOk.Text" xml:space="preserve">
+    <value>2. 讀取此磁碟索引</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>SSH 遠端磁碟連線</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>712, 468</value>
+  </data>
+  <data name="$this.Icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\icatch-dvr.ico;System.Drawing.Icon, System.Drawing</value>
+  </data>
+</root>

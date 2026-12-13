@@ -1,0 +1,76 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <LangVersion>preview</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <RootNamespace>iCatchReadOnlyViewer</RootNamespace>
+    <AssemblyName>iCatchReadOnlyViewer</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>icatch-dvr.ico</ApplicationIcon>
+    <PackageLicenseExpression>CC0-1.0</PackageLicenseExpression>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <NeutralLanguage>zh-Hant</NeutralLanguage>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LibVLCSharp" Version="3.10.2" />
+    <PackageReference Include="LibVLCSharp.WinForms" Version="3.10.2" />
+    <PackageReference Include="VideoLAN.LibVLC.Windows" Version="3.0.24" />
+    <PackageReference Include="SSH.NET" Version="2026.0.1" />
+    <InternalsVisibleTo Include="iCatchReadOnlyViewer.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 散佈授權文件：LGPL 元件（LibVLC）要求隨附授權與原始碼取得方式 -->
+    <None Include="..\..\THIRD-PARTY-NOTICES.txt" Link="THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\LICENSE" Link="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 不隨程式散佈 LibVLC 內屬於 GPL 的外掛：本程式只用到播放，用不到這些（見 THIRD-PARTY-NOTICES.txt）。
+         使用 VideoLAN.LibVLC.Windows 套件提供的 VlcWindowsX64ExcludeFiles 排除機制。 -->
+    <VlcWindowsX64ExcludeFiles Include="plugins\codec\libx26410b_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\access\libcdda_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\access\libdcp_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\access\librtp_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\access\libsftp_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\access_output\libaccess_output_livehttp_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\audio_filter\libdolby_surround_decoder_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\audio_filter\libheadphone_channel_mixer_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\spu\libremoteosd_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\demux\libadaptive_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="plugins\lua\liblua_plugin.dll" />
+    <VlcWindowsX64ExcludeFiles Include="lua\%2A%2A" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Forms\MainForm.Export.cs" />
+    <Compile Update="Forms\MainForm.ExportQueue.cs" />
+    <Compile Update="Forms\MainForm.Layout.cs" />
+    <Compile Update="Forms\MainForm.Mp4Folder.cs" />
+    <Compile Update="Forms\MainForm.Playback.cs" />
+    <Compile Update="Forms\MainForm.Source.cs" />
+    <Compile Update="Forms\MainForm.Streaming.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Resources\Strings.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Update="Resources\Strings.Designer.cs">
+      <DependentUpon>Strings.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+  </ItemGroup>
+
+</Project>

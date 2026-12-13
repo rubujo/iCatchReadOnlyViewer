@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/iCatchReadOnlyViewer/iCatchReadOnlyViewer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/iCatchReadOnlyViewer.Tests/iCatchReadOnlyViewer.Tests.csproj" />
+  </Folder>
+</Solution>

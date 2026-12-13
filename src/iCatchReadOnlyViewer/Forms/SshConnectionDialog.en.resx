@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_grpStep2.Text" xml:space="preserve">
+    <value>Step 2: Select the remote disk (auto-filled from the detection above, or enter manually)</value>
+  </data>
+  <data name="_lblDisks.Text" xml:space="preserve">
+    <value>Detected disks:</value>
+  </data>
+  <data name="_lblDev.Text" xml:space="preserve">
+    <value>Device path:</value>
+  </data>
+  <data name="_txtDev.PlaceholderText" xml:space="preserve">
+    <value>e.g. /dev/sdd (auto-filled by the detection above)</value>
+  </data>
+  <data name="_lblModel.Text" xml:space="preserve">
+    <value>Verify model:</value>
+  </data>
+  <data name="_txtModel.PlaceholderText" xml:space="preserve">
+    <value>e.g. TOSHIBA HDWT840 (optional)</value>
+  </data>
+  <data name="_grpStep1.Text" xml:space="preserve">
+    <value>Step 1: Connection and authentication</value>
+  </data>
+  <data name="_lblProfile.Text" xml:space="preserve">
+    <value>Profile:</value>
+  </data>
+  <data name="_btnSaveProfile.Text" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="_btnDeleteProfile.Text" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="_lblHost.Text" xml:space="preserve">
+    <value>SSH host:</value>
+  </data>
+  <data name="_lblUser.Text" xml:space="preserve">
+    <value>User:</value>
+  </data>
+  <data name="_txtTarget.PlaceholderText" xml:space="preserve">
+    <value>e.g. 192.168.1.100 or host:2222</value>
+  </data>
+  <data name="_btnProbe.Text" xml:space="preserve">
+    <value>1. Detect disks ▶</value>
+  </data>
+  <data name="_lblAuth.Text" xml:space="preserve">
+    <value>Authentication:</value>
+  </data>
+  <data name="_lblKey.Text" xml:space="preserve">
+    <value>Private key file:</value>
+  </data>
+  <data name="_txtKeyPath.PlaceholderText" xml:space="preserve">
+    <value>e.g. C:\Users\...\.ssh\id_ed25519 or .pem</value>
+  </data>
+  <data name="_btnBrowseKey.Text" xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="_lblPwd.Text" xml:space="preserve">
+    <value>Password / passphrase:</value>
+  </data>
+  <data name="_chkShowPwd.Text" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="_chkRememberPwd.Text" xml:space="preserve">
+    <value>Remember password (DPAPI)</value>
+  </data>
+  <data name="_lblHint.Text" xml:space="preserve">
+    <value>Step 1: Enter the SSH host, user and authentication method, then click “1. Detect disks ▶” (or press Enter).</value>
+  </data>
+  <data name="_btnCancel.Text" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="_btnOk.Text" xml:space="preserve">
+    <value>2. Read index of this disk</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>SSH Remote Disk Connection</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>712, 504</value>
+  </data>
+</root>

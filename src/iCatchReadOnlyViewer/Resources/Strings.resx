@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Disk_UnknownModel" xml:space="preserve">
+    <value>(未知型號)</value>
+  </data>
+  <data name="Disk_ReadOnlySuffix" xml:space="preserve">
+    <value> [唯讀 RO=1]</value>
+  </data>
+  <data name="Disk_NotReadOnlySuffix" xml:space="preserve">
+    <value> [⚠ 非唯讀]</value>
+  </data>
+  <data name="Disk_ImageName" xml:space="preserve">
+    <value>映像檔: {0}</value>
+  </data>
+  <data name="Ssh_ListFailed" xml:space="preserve">
+    <value>無法列舉遠端磁碟 (code {0}): {1}</value>
+  </data>
+  <data name="Ssh_LsblkParseFailed" xml:space="preserve">
+    <value>無法解析遠端 lsblk JSON 回應：{0}</value>
+  </data>
+  <data name="Ssh_InvalidDevicePath" xml:space="preserve">
+    <value>無效的裝置路徑：{0}</value>
+  </data>
+  <data name="Ssh_SetRoFailed" xml:space="preserve">
+    <value>無法將遠端磁碟設為唯讀 (code {0})：{1}</value>
+  </data>
+  <data name="Ssh_AuthCancelledWindowClosed" xml:space="preserve">
+    <value>視窗已關閉，已取消 SSH 驗證。</value>
+  </data>
+  <data name="Ssh_KeyFileNotFound" xml:space="preserve">
+    <value>找不到 SSH 私鑰檔案：{0}</value>
+  </data>
+  <data name="Ssh_KeyPassphraseTitle" xml:space="preserve">
+    <value>SSH 私鑰密碼</value>
+  </data>
+  <data name="Ssh_KeyPassphrasePrompt" xml:space="preserve">
+    <value>請輸入私鑰 {0} 的密碼：</value>
+  </data>
+  <data name="Ssh_KeyPassphraseCancelled" xml:space="preserve">
+    <value>已取消 SSH 私鑰密碼輸入。</value>
+  </data>
+  <data name="Ssh_AuthTitle" xml:space="preserve">
+    <value>SSH 驗證 ({0}@{1})</value>
+  </data>
+  <data name="Ssh_KeyPathRequired" xml:space="preserve">
+    <value>已選擇「指定私鑰檔案」，請先指定有效的私鑰路徑。</value>
+  </data>
+  <data name="Ssh_PasswordLoginTitle" xml:space="preserve">
+    <value>SSH 密碼登入</value>
+  </data>
+  <data name="Ssh_PasswordPrompt" xml:space="preserve">
+    <value>請輸入 {0}@{1}:{2} 的 SSH 密碼：</value>
+  </data>
+  <data name="Ssh_LoginCancelled" xml:space="preserve">
+    <value>已取消 SSH 登入。</value>
+  </data>
+  <data name="Ssh_HostKeyChanged" xml:space="preserve">
+    <value>⚠ 警告：主機 {0}:{1} ({2}) 的 SSH 指紋與先前信任的紀錄不同！
+
+先前：{3}
+目前：{4}
+
+這可能代表遠端主機已重新安裝，也可能是有人正在進行中間人攻擊。
+是否仍要信任新的指紋並繼續連線？</value>
+  </data>
+  <data name="Ssh_HostKeyNew" xml:space="preserve">
+    <value>首次連線至主機 {0}:{1} ({2})
+指紋：{3}
+
+是否信任此 SSH 主機並記住指紋？</value>
+  </data>
+  <data name="Ssh_HostKeyChangedTitle" xml:space="preserve">
+    <value>SSH 主機指紋已變更</value>
+  </data>
+  <data name="Ssh_HostKeyConfirmTitle" xml:space="preserve">
+    <value>確認 SSH 主機指紋</value>
+  </data>
+  <data name="Ssh_PasswordRetryPrompt" xml:space="preserve">
+    <value>密碼驗證失敗，請重新輸入 {0}@{1}:{2} 的密碼：</value>
+  </data>
+  <data name="Ssh_KeyRejectedPrompt" xml:space="preserve">
+    <value>金鑰未通過，請輸入 {0}@{1}:{2} 的密碼：</value>
+  </data>
+  <data name="Ssh_HostTrustCancelled" xml:space="preserve">
+    <value>已取消 SSH 主機信任驗證。</value>
+  </data>
+  <data name="Ssh_ReadFailed" xml:space="preserve">
+    <value>SSH 遠端讀取失敗 (code {0}): {1}</value>
+  </data>
+  <data name="Ssh_ScanFailed" xml:space="preserve">
+    <value>SSH 區段掃描失敗 (code {0}): {1}</value>
+  </data>
+  <data name="Win_InvalidDevicePath" xml:space="preserve">
+    <value>不是有效的 Windows 實體磁碟路徑：{0}</value>
+  </data>
+  <data name="Win_LocalDiskPath" xml:space="preserve">
+    <value>本機磁碟: {0}</value>
+  </data>
+  <data name="Win_LocalDiskModelPath" xml:space="preserve">
+    <value>本機磁碟: {0} ({1})</value>
+  </data>
+  <data name="Win_PowerShellStartFailed" xml:space="preserve">
+    <value>無法啟動 PowerShell 列舉磁碟。</value>
+  </data>
+  <data name="Win_EnumerateFailed" xml:space="preserve">
+    <value>列舉 Windows 實體磁碟失敗: {0}</value>
+  </data>
+  <data name="Win_AdminRequired" xml:space="preserve">
+    <value>無法開啟 {0}：讀取 Windows 實體硬碟需要以系統管理員身分執行本程式。</value>
+  </data>
+  <data name="Win_UnknownDiskSize" xml:space="preserve">
+    <value>未知實體磁碟大小，無法自動界定掃描範圍。</value>
+  </data>
+  <data name="Tile_StreamFormat" xml:space="preserve">
+    <value>CAM {0:D2} 串流格式</value>
+  </data>
+  <data name="Export_OptionsTitle" xml:space="preserve">
+    <value>匯出 MP4 設定 ({0:yyyy-MM-dd HH:00})</value>
+  </data>
+  <data name="Export_FiveMinFromCurrent" xml:space="preserve">
+    <value>從目前位置起 5 分鐘 ({0:D2}:{1:D2})</value>
+  </data>
+  <data name="Export_DiskHintRecommended" xml:space="preserve">
+    <value>{0}（建議上限：{1}%）</value>
+  </data>
+  <data name="Export_TimeFormatInvalid" xml:space="preserve">
+    <value>時間格式請輸入 mm:ss（00:00 ~ 59:59）。</value>
+  </data>
+  <data name="Common_FormatError" xml:space="preserve">
+    <value>格式錯誤</value>
+  </data>
+  <data name="Export_EndMustBeAfterStart" xml:space="preserve">
+    <value>結束時間必須大於起始時間。</value>
+  </data>
+  <data name="Export_RangeError" xml:space="preserve">
+    <value>區間錯誤</value>
+  </data>
+  <data name="Export_DiskHintRecommendedAlt" xml:space="preserve">
+    <value>{0}（推薦上限：{1}%）</value>
+  </data>
+  <data name="Queue_ChooseFolder" xml:space="preserve">
+    <value>選擇批次 MP4 匯出資料夾</value>
+  </data>
+  <data name="Queue_NoHoursInRange" xml:space="preserve">
+    <value>指定區間內沒有找到任何錄影小時索引。</value>
+  </data>
+  <data name="Queue_NoMatchingTitle" xml:space="preserve">
+    <value>無符合時段</value>
+  </data>
+  <data name="Queue_NoUnindexedToAdd" xml:space="preserve">
+    <value>目前沒有尚未加入佇列的未索引／補回時段（請先執行全碟掃描，或匯入 .json / .tsv）。</value>
+  </data>
+  <data name="Queue_AllAlreadyQueued" xml:space="preserve">
+    <value>所有已偵測到的時段皆已在佇列中（或尚未載入索引）。</value>
+  </data>
+  <data name="Queue_NothingAddedTitle" xml:space="preserve">
+    <value>無新增時段</value>
+  </data>
+  <data name="Queue_SelectHourFirst" xml:space="preserve">
+    <value>請先在主視窗左側點選一個錄影時段。</value>
+  </data>
+  <data name="Queue_NoHourSelectedTitle" xml:space="preserve">
+    <value>未選擇時段</value>
+  </data>
+  <data name="Queue_RetryPrompt" xml:space="preserve">
+    <value>目前上方的「輸出資料夾」({0}) 與部分重試項目的原路徑不同。
+是否一併將重試項目的輸出路徑更新為「{0}」？
+
+• [是] 更新為新路徑並重設為等待中
+• [否] 維持原路徑並重設為等待中
+• [取消] 不進行重試</value>
+  </data>
+  <data name="Queue_RetryTitle" xml:space="preserve">
+    <value>重試失敗 / 已取消項目</value>
+  </data>
+  <data name="Queue_ApplyScopePrompt" xml:space="preserve">
+    <value>目前清單中已選取 {0} 筆項目。
+要將「{1}」套用到哪個範圍？
+
+• [是] 僅套用到已選取的未完成項目
+• [否] 套用到全部未完成項目（等待中／失敗／已取消）
+• [取消] 不做變更</value>
+  </data>
+  <data name="Queue_ApplyOutDirTitle" xml:space="preserve">
+    <value>套用輸出資料夾</value>
+  </data>
+  <data name="Queue_OutDirUpdated" xml:space="preserve">
+    <value>已將 {0:N0} 筆未完成項目的輸出資料夾更新為：
+{1}</value>
+  </data>
+  <data name="Queue_NothingToUpdate" xml:space="preserve">
+    <value>沒有可更新的未完成項目（已完成或執行中的項目不會被更改）。</value>
+  </data>
+  <data name="Queue_ApplyDoneTitle" xml:space="preserve">
+    <value>套用完成</value>
+  </data>
+  <data name="Queue_ProgressActive" xml:space="preserve">
+    <value>進度: {0} / {1} ｜ ▶ 處理中: {2} ({3})</value>
+  </data>
+  <data name="Queue_Progress" xml:space="preserve">
+    <value>進度: {0} / {1}</value>
+  </data>
+  <data name="Export_Streaming" xml:space="preserve">
+    <value>串流讀取中...</value>
+  </data>
+  <data name="Export_StreamingMiB" xml:space="preserve">
+    <value>串流讀取中 ({0} MiB)...</value>
+  </data>
+  <data name="Export_Muxing" xml:space="preserve">
+    <value>FFmpeg 封裝中 (CAM {0:D2}, {1}/{2})...</value>
+  </data>
+  <data name="Export_FfmpegStartFailed" xml:space="preserve">
+    <value>無法啟動 ffmpeg</value>
+  </data>
+  <data name="Export_FfmpegFailed" xml:space="preserve">
+    <value>FFmpeg 失敗: {0}</value>
+  </data>
+  <data name="Export_QueueRunning" xml:space="preserve">
+    <value>匯出佇列正在執行中，請先停止佇列再進行單筆匯出。</value>
+  </data>
+  <data name="Queue_RunningTitle" xml:space="preserve">
+    <value>匯出佇列執行中</value>
+  </data>
+  <data name="Export_ChooseFolder" xml:space="preserve">
+    <value>選擇 MP4 匯出資料夾</value>
+  </data>
+  <data name="Export_ExportingTo" xml:space="preserve">
+    <value>正在匯出 {0} 至 {1}...</value>
+  </data>
+  <data name="Export_ExportingMsg" xml:space="preserve">
+    <value>正在匯出 {0}：{1}</value>
+  </data>
+  <data name="Export_SkippedSuffix" xml:space="preserve">
+    <value>（另有 {0} 個片段因資料殘缺無法解碼，已略過：{1}）</value>
+  </data>
+  <data name="Export_Done" xml:space="preserve">
+    <value>匯出完成：{0} 支 MP4（含 {1} 路音軌）已儲存至 {2}</value>
+  </data>
+  <data name="Export_Cancelled" xml:space="preserve">
+    <value>已取消匯出。</value>
+  </data>
+  <data name="Export_FailedTitle" xml:space="preserve">
+    <value>匯出失敗</value>
+  </data>
+  <data name="Export_FailedStatus" xml:space="preserve">
+    <value>匯出失敗。</value>
+  </data>
+  <data name="Export_DiskFull" xml:space="preserve">
+    <value>磁碟 {0} 空間不足（目前使用率 {1:F1}% ≥ 上限 {2}%，剩餘 {3:F2} GiB），已停止匯出作業。</value>
+  </data>
+  <data name="Disk_NoOutputFolder" xml:space="preserve">
+    <value>尚未指定輸出資料夾；系統磁碟建議上限 75%～80%、獨立大硬碟建議 85%～90%。</value>
+  </data>
+  <data name="Disk_UncPath" xml:space="preserve">
+    <value>偵測為網路路徑 (UNC)：無法本機偵測剩餘容量，請手動留意遠端空間。</value>
+  </data>
+  <data name="Disk_UnknownDestination" xml:space="preserve">
+    <value>無法識別目的地磁碟。</value>
+  </data>
+  <data name="Disk_KindFixed" xml:space="preserve">
+    <value>本機磁碟</value>
+  </data>
+  <data name="Disk_KindRemovable" xml:space="preserve">
+    <value>可移除/外接碟</value>
+  </data>
+  <data name="Disk_KindNetwork" xml:space="preserve">
+    <value>網路磁碟</value>
+  </data>
+  <data name="Disk_KindRam" xml:space="preserve">
+    <value>RAM 磁碟</value>
+  </data>
+  <data name="Disk_NoQuotaCheck" xml:space="preserve">
+    <value>{0}（{1}）：無法保證遠端配額檢查，請自行預留空間。</value>
+  </data>
+  <data name="Disk_NotReady" xml:space="preserve">
+    <value>{0}（{1}）：磁碟尚未就緒。</value>
+  </data>
+  <data name="Disk_RoleSystem" xml:space="preserve">
+    <value>系統碟建議 75%~80%</value>
+  </data>
+  <data name="Disk_RoleLargeData" xml:space="preserve">
+    <value>大容量資料碟建議 85%~90%</value>
+  </data>
+  <data name="Disk_RoleGeneral" xml:space="preserve">
+    <value>一般/SSD 建議 80%</value>
+  </data>
+  <data name="Disk_Fat32Warning" xml:space="preserve">
+    <value>⚠ FAT32 單檔上限 4 GiB，請改用 NTFS/exFAT</value>
+  </data>
+  <data name="Disk_LimitReached" xml:space="preserve">
+    <value>⚠ 目前已達設定上限 {0}%</value>
+  </data>
+  <data name="Disk_NoteSeparator" xml:space="preserve">
+    <value>｜</value>
+  </data>
+  <data name="Disk_NoteJoin" xml:space="preserve">
+    <value>；</value>
+  </data>
+  <data name="Disk_Summary" xml:space="preserve">
+    <value>{0} [{1}{2} · {3}] 剩 {4:F1}/{5:F0} GiB（已用 {6:F1}%，{7}）{8}</value>
+  </data>
+  <data name="Disk_SystemSuffix" xml:space="preserve">
+    <value>/系統碟</value>
+  </data>
+  <data name="Disk_DetectFailed" xml:space="preserve">
+    <value>無法偵測目的地磁碟資訊，請確認路徑是否有效。</value>
+  </data>
+  <data name="Ffmpeg_WingetTitle" xml:space="preserve">
+    <value>透過 winget 安裝 FFmpeg（推薦）</value>
+  </data>
+  <data name="Ffmpeg_WingetDesc" xml:space="preserve">
+    <value>開啟終端機執行 winget install Gyan.FFmpeg</value>
+  </data>
+  <data name="Ffmpeg_WebTitle" xml:space="preserve">
+    <value>前往 FFmpeg 官方下載頁面</value>
+  </data>
+  <data name="Ffmpeg_WebDesc" xml:space="preserve">
+    <value>開啟 https://ffmpeg.org/download.html</value>
+  </data>
+  <data name="Ffmpeg_BrowseTitle" xml:space="preserve">
+    <value>手動選擇已安裝的 ffmpeg.exe...</value>
+  </data>
+  <data name="Ffmpeg_BrowseDesc" xml:space="preserve">
+    <value>指定本機既有的 ffmpeg.exe 並記住路徑</value>
+  </data>
+  <data name="Ffmpeg_MissingCaption" xml:space="preserve">
+    <value>缺少 FFmpeg</value>
+  </data>
+  <data name="Ffmpeg_MissingHeading" xml:space="preserve">
+    <value>偵測不到 FFmpeg，無法封裝 MP4 影片</value>
+  </data>
+  <data name="Ffmpeg_MissingText" xml:space="preserve">
+    <value>匯出 MP4 需要 FFmpeg。你可以透過 winget 一鍵安裝、前往官網下載，或手動指定現有的 ffmpeg.exe：</value>
+  </data>
+  <data name="Ffmpeg_WingetOpened" xml:space="preserve">
+    <value>已開啟 winget 安裝視窗，安裝完成後請再按一次「匯出此小時 MP4」。</value>
+  </data>
+  <data name="Ffmpeg_ChooseExe" xml:space="preserve">
+    <value>選擇 ffmpeg.exe</value>
+  </data>
+  <data name="Job_Waiting" xml:space="preserve">
+    <value>等待中</value>
+  </data>
+  <data name="Queue_ButtonText" xml:space="preserve">
+    <value>匯出佇列...</value>
+  </data>
+  <data name="Queue_NoWaitingJobs" xml:space="preserve">
+    <value>佇列中沒有「等待中」的匯出工作。</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>匯出佇列</value>
+  </data>
+  <data name="Queue_PreparingStream" xml:space="preserve">
+    <value>準備串流...</value>
+  </data>
+  <data name="Queue_ButtonProgress" xml:space="preserve">
+    <value>匯出佇列 ({0}/{1})</value>
+  </data>
+  <data name="Queue_StatusProgress" xml:space="preserve">
+    <value>佇列匯出 ({0}/{1}): {2}</value>
+  </data>
+  <data name="Queue_JobDone" xml:space="preserve">
+    <value>完成：{0} 支 MP4（{1} 路音軌）</value>
+  </data>
+  <data name="Job_Cancelled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="Queue_DiskFullTitle" xml:space="preserve">
+    <value>磁碟空間不足，已停止佇列</value>
+  </data>
+  <data name="Queue_Stopped" xml:space="preserve">
+    <value>匯出佇列已停止。</value>
+  </data>
+  <data name="Queue_Finished" xml:space="preserve">
+    <value>匯出佇列執行完成。</value>
+  </data>
+  <data name="Job_FullHour" xml:space="preserve">
+    <value>{0:yyyy-MM-dd HH:00} (整小時)</value>
+  </data>
+  <data name="Job_Streaming" xml:space="preserve">
+    <value>串流讀取中</value>
+  </data>
+  <data name="Job_Muxing" xml:space="preserve">
+    <value>FFmpeg 封裝中</value>
+  </data>
+  <data name="Job_Completed" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="Job_Failed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="Tile_Zoom" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="Audio_Mute" xml:space="preserve">
+    <value>靜音</value>
+  </data>
+  <data name="Tile_BackToGrid" xml:space="preserve">
+    <value>返回多格</value>
+  </data>
+  <data name="Mp4_Scanning" xml:space="preserve">
+    <value>正在掃描 MP4 資料夾：{0}...</value>
+  </data>
+  <data name="Mp4_FolderLabel" xml:space="preserve">
+    <value>MP4 資料夾: {0}</value>
+  </data>
+  <data name="Mp4_Loaded" xml:space="preserve">
+    <value>已載入 {0:N0} 支 MP4（共 {1:N0} 小時 / {2} 路），請點選左側時段播放。</value>
+  </data>
+  <data name="Mp4_NoneFound" xml:space="preserve">
+    <value>資料夾中找不到符合 DVR 命名的 MP4 檔案：{0}</value>
+  </data>
+  <data name="Mp4_PlayingEvent" xml:space="preserve">
+    <value>正在播放事件 MP4：CAM {0:D2}（{1:HH:mm:ss}），可由各畫面下拉選單切回完整時段。</value>
+  </data>
+  <data name="Mp4_Playing" xml:space="preserve">
+    <value>正在播放 MP4：{0:yyyy-MM-dd HH:mm:ss}（{1}x）。</value>
+  </data>
+  <data name="Tile_TitleEvent" xml:space="preserve">
+    <value>CAM {0:D2} · [事件播放中]</value>
+  </data>
+  <data name="Play_Mp4RateChanged" xml:space="preserve">
+    <value>已切換 MP4 播放倍速為 {0}x。</value>
+  </data>
+  <data name="Play_PauseAll" xml:space="preserve">
+    <value>全部暫停</value>
+  </data>
+  <data name="Play_ResumeAll" xml:space="preserve">
+    <value>全部繼續</value>
+  </data>
+  <data name="Play_RateChanged" xml:space="preserve">
+    <value>已即時切換播放倍速為 {0}x（{1}）。</value>
+  </data>
+  <data name="Play_KeyframesOnly" xml:space="preserve">
+    <value>僅關鍵影格快轉</value>
+  </data>
+  <data name="Play_AllFrames" xml:space="preserve">
+    <value>全畫格</value>
+  </data>
+  <data name="Play_Ended" xml:space="preserve">
+    <value>{0} / {1} ({2} · 已播畢)</value>
+  </data>
+  <data name="Play_HourNotFound" xml:space="preserve">
+    <value>找不到 {0:yyyy-MM-dd HH:00} 的索引紀錄（若此區間可能位於未索引區域，請先點「掃描無索引區段」）。</value>
+  </data>
+  <data name="Play_HourNotFoundTitle" xml:space="preserve">
+    <value>查無此時段</value>
+  </data>
+  <data name="Src_IndexLabel" xml:space="preserve">
+    <value>索引: {0}</value>
+  </data>
+  <data name="Src_CandidatesLabel" xml:space="preserve">
+    <value>候選清單: {0}</value>
+  </data>
+  <data name="Src_JsonNoRecords" xml:space="preserve">
+    <value>此 JSON 檔案沒有有效的索引紀錄。</value>
+  </data>
+  <data name="Src_VirtualIndexTitle" xml:space="preserve">
+    <value>虛擬索引</value>
+  </data>
+  <data name="Src_VirtualLoaded" xml:space="preserve">
+    <value>已從 {1} 載入 {0} 筆虛擬索引（總計 {2} 小時）</value>
+  </data>
+  <data name="Src_OpenToPlaySuffix" xml:space="preserve">
+    <value>；請再開啟對應的磁碟或映像檔以播放影片。</value>
+  </data>
+  <data name="Src_Period" xml:space="preserve">
+    <value>。</value>
+  </data>
+  <data name="Src_VirtualReadFailed" xml:space="preserve">
+    <value>讀取虛擬索引失敗：{0}</value>
+  </data>
+  <data name="Common_Error" xml:space="preserve">
+    <value>錯誤</value>
+  </data>
+  <data name="Src_TsvEmpty" xml:space="preserve">
+    <value>此 TSV 檔案是空的。</value>
+  </data>
+  <data name="Src_CandidatesTitle" xml:space="preserve">
+    <value>候選清單</value>
+  </data>
+  <data name="Src_TsvBadColumns" xml:space="preserve">
+    <value>TSV 欄位格式不符合（需包含 range_start、range_end，以及 first_timestamp_us 或 hour）。</value>
+  </data>
+  <data name="Src_TsvImported" xml:space="preserve">
+    <value>已從 {0} 匯入 {1:N0} 個缺漏小時（略過既有 {2:N0} 小時，總計 {3:N0} 小時）</value>
+  </data>
+  <data name="Src_OpenToPlayExportSuffix" xml:space="preserve">
+    <value>；請再開啟對應的磁碟或映像檔以播放／匯出。</value>
+  </data>
+  <data name="Src_TsvReadFailed" xml:space="preserve">
+    <value>讀取候選清單 TSV 失敗：{0}</value>
+  </data>
+  <data name="Src_NoRecent" xml:space="preserve">
+    <value>（尚無最近開啟紀錄）</value>
+  </data>
+  <data name="Src_FileNotFound" xml:space="preserve">
+    <value>找不到檔案：{0}</value>
+  </data>
+  <data name="Src_RecentTitle" xml:space="preserve">
+    <value>最近開啟</value>
+  </data>
+  <data name="Src_FolderNotFound" xml:space="preserve">
+    <value>找不到資料夾：{0}</value>
+  </data>
+  <data name="Src_ClearRecent" xml:space="preserve">
+    <value>清除最近開啟紀錄</value>
+  </data>
+  <data name="Src_RecentCleared" xml:space="preserve">
+    <value>已清除最近開啟紀錄。</value>
+  </data>
+  <data name="Src_ClearSecrets" xml:space="preserve">
+    <value>清除所有已記住的 SSH 密碼</value>
+  </data>
+  <data name="Src_ClearSecretsConfirm" xml:space="preserve">
+    <value>確定要清除本機所有已記住的 SSH 密碼（含設定檔內的密碼）嗎？</value>
+  </data>
+  <data name="Src_ClearSecretsTitle" xml:space="preserve">
+    <value>清除 SSH 密碼</value>
+  </data>
+  <data name="Src_SecretsCleared" xml:space="preserve">
+    <value>已清除本機所有已記住的 SSH 密碼。</value>
+  </data>
+  <data name="Src_DisconnectStopsQueue" xml:space="preserve">
+    <value>目前有匯出佇列正在執行，中斷連線將會停止並清除目前的匯出佇列。是否繼續？</value>
+  </data>
+  <data name="Src_NoSource" xml:space="preserve">
+    <value>未載入來源</value>
+  </data>
+  <data name="Src_Disconnected" xml:space="preserve">
+    <value>已中斷 SSH 連線／關閉來源，請重新選擇資料來源。</value>
+  </data>
+  <data name="Src_SwitchStopsQueue" xml:space="preserve">
+    <value>目前有匯出佇列正在執行，切換來源將會停止並清除目前的匯出佇列。是否繼續？</value>
+  </data>
+  <data name="Src_ReadingIndex" xml:space="preserve">
+    <value>正在從 {0} 讀取 16 MiB 索引區...</value>
+  </data>
+  <data name="Src_LoadedHours" xml:space="preserve">
+    <value>已載入 {0} 個錄影小時（共 {1} 天）</value>
+  </data>
+  <data name="Src_KeptVirtual" xml:space="preserve">
+    <value>（含保留 {0} 筆虛擬索引）</value>
+  </data>
+  <data name="Src_PickHint" xml:space="preserve">
+    <value>，請點選左側時段或輸入時間定位。</value>
+  </data>
+  <data name="Src_NoValidIndex" xml:space="preserve">
+    <value>前 16 MiB 未找到有效的 iCATCH HOUR_ 索引。</value>
+  </data>
+  <data name="Src_LoadCancelled" xml:space="preserve">
+    <value>已取消載入來源。</value>
+  </data>
+  <data name="Src_IndexReadFailed" xml:space="preserve">
+    <value>索引讀取失敗。</value>
+  </data>
+  <data name="Src_ReadFailedTitle" xml:space="preserve">
+    <value>讀取失敗</value>
+  </data>
+  <data name="Src_DiskEnd" xml:space="preserve">
+    <value>磁碟尾端</value>
+  </data>
+  <data name="Src_ApproxGiB" xml:space="preserve">
+    <value>（約 {0:F1} GiB）</value>
+  </data>
+  <data name="Src_ScanModePrompt" xml:space="preserve">
+    <value>請選擇無索引資料掃描模式（皆唯讀，不寫入來源硬碟）：
+
+• [是] 全碟完整掃描（16 MiB ～ 磁碟尾端，逐區塊不跳格，可找出所有未索引小時與短事件片段；耗時較長，可隨時「中斷掃描」）
+• [否] 僅快速取樣最大無索引區段（{0:F2} GiB ～ {1}{2}，每 16 MiB 取樣 2 MiB）
+• [取消] 不執行掃描</value>
+  </data>
+  <data name="Src_ScanTitle" xml:space="preserve">
+    <value>掃描無索引區段</value>
+  </data>
+  <data name="Src_ModeFull" xml:space="preserve">
+    <value>全碟完整掃描</value>
+  </data>
+  <data name="Src_ModeQuick" xml:space="preserve">
+    <value>快速區段掃描</value>
+  </data>
+  <data name="Src_Scanning" xml:space="preserve">
+    <value>正在進行{0}：{1}%（已發現 {2} 個小時）...</value>
+  </data>
+  <data name="Src_ScanDone" xml:space="preserve">
+    <value>無索引區段掃描完成：新發現 {0} 個小時（總計 {1} 小時 / {2} 天）。</value>
+  </data>
+  <data name="Src_ScanCancelled" xml:space="preserve">
+    <value>已中斷無索引區段掃描。</value>
+  </data>
+  <data name="Src_ScanFailedTitle" xml:space="preserve">
+    <value>掃描失敗</value>
+  </data>
+  <data name="Src_ScanFailed" xml:space="preserve">
+    <value>無索引區段掃描失敗。</value>
+  </data>
+  <data name="Src_SaveIndexTitle" xml:space="preserve">
+    <value>儲存虛擬索引 JSON</value>
+  </data>
+  <data name="Src_IndexSaved" xml:space="preserve">
+    <value>已匯出 {0} 筆索引至 {1}</value>
+  </data>
+  <data name="Src_IndexWriteFailed" xml:space="preserve">
+    <value>無法寫入索引檔：{0}</value>
+  </data>
+  <data name="Cal_MonthFormat" xml:space="preserve">
+    <value>{0:yyyy 年 MM 月}</value>
+  </data>
+  <data name="Stream_NoSource" xml:space="preserve">
+    <value>目前已載入虛擬索引，但尚未開啟對應的磁碟或映像檔。
+請先透過「開啟映像檔」、「Windows 實體硬碟」或「SSH 遠端硬碟」開啟資料來源。</value>
+  </data>
+  <data name="Stream_NoSourceTitle" xml:space="preserve">
+    <value>尚未開啟資料來源</value>
+  </data>
+  <data name="Stream_PlayingEvent" xml:space="preserve">
+    <value>正在播放事件 CAM {0:D2}（{1:HH:mm:ss}，{2}），播畢將自動切回連續串流。</value>
+  </data>
+  <data name="Stream_SeekCached" xml:space="preserve">
+    <value>從快取跳轉至 {0:yyyy-MM-dd HH:mm:ss}...</value>
+  </data>
+  <data name="Stream_PlayingCached" xml:space="preserve">
+    <value>正在播放 {0:yyyy-MM-dd HH:mm:ss}（已快取本小時全部畫格，可自由拖曳進度）。</value>
+  </data>
+  <data name="Stream_StreamingWindow" xml:space="preserve">
+    <value>正在串流 {0:yyyy-MM-dd HH:mm:ss}（視窗 {1} MiB）...</value>
+  </data>
+  <data name="Stream_StreamingProgress" xml:space="preserve">
+    <value>正在串流 {0:yyyy-MM-dd HH:00}（{1} / {2} MiB，已收 {3:N0} 畫格）...</value>
+  </data>
+  <data name="Stream_Stopped" xml:space="preserve">
+    <value>已停止串流。</value>
+  </data>
+  <data name="Stream_Error" xml:space="preserve">
+    <value>串流錯誤：{0}</value>
+  </data>
+  <data name="Stream_Done" xml:space="preserve">
+    <value>{0:yyyy-MM-dd HH:00} 串流完成（共 {1:N0} 畫格 / {2:N0} 音訊，已快取）。</value>
+  </data>
+  <data name="Stream_CacheLimit" xml:space="preserve">
+    <value>本小時資料量超過記憶體快取上限（{0} GiB），請改用「匯出此小時 MP4」或縮短範圍。</value>
+  </data>
+  <data name="Stream_EventFinished" xml:space="preserve">
+    <value>CAM {0:D2} 事件播畢，已切回連續串流。</value>
+  </data>
+  <data name="Seg_EventLabel" xml:space="preserve">
+    <value>CAM {0:D2} {1:HH:mm:ss} (事件, {2}x{3})</value>
+  </data>
+  <data name="Seg_EventDetail" xml:space="preserve">
+    <value>事件 {0:HH:mm:ss} · {1}x{2} · {3}</value>
+  </data>
+  <data name="Seg_ProfileLabel" xml:space="preserve">
+    <value>{0} {1}x{2}@{3}fps · {4}</value>
+  </data>
+  <data name="Seg_Full" xml:space="preserve">
+    <value>完整</value>
+  </data>
+  <data name="Seg_Fragment" xml:space="preserve">
+    <value>片段</value>
+  </data>
+  <data name="Open_Filter" xml:space="preserve">
+    <value>映像檔、虛擬索引或候選清單|*.img;*.bin;*.dd;*.json;*.tsv|Disk Images|*.img;*.bin;*.dd|Virtual Index JSON|*.json|Fullscan Candidates TSV|*.tsv|All files|*.*</value>
+  </data>
+  <data name="Open_Mp4FolderDesc" xml:space="preserve">
+    <value>選擇已匯出的 DVR MP4 資料夾（支援 FullHours / Events 子資料夾）</value>
+  </data>
+  <data name="Open_DropNotFound" xml:space="preserve">
+    <value>找不到拖放的檔案或資料夾。</value>
+  </data>
+  <data name="Open_FailedTitle" xml:space="preserve">
+    <value>無法開啟</value>
+  </data>
+  <data name="Sidebar_Hide" xml:space="preserve">
+    <value>隱藏側欄</value>
+  </data>
+  <data name="Sidebar_Show" xml:space="preserve">
+    <value>顯示側欄</value>
+  </data>
+  <data name="Main_Closing" xml:space="preserve">
+    <value>正在停止背景作業並關閉視窗...</value>
+  </data>
+  <data name="Ssh_NewProfilePlaceholder" xml:space="preserve">
+    <value>（未選擇 / 新增連線）</value>
+  </data>
+  <data name="Ssh_PassHintKey" xml:space="preserve">
+    <value>選填：私鑰密碼（無加密私鑰可留空）</value>
+  </data>
+  <data name="Ssh_PassHintPassword" xml:space="preserve">
+    <value>SSH 登入密碼（留空則連線時詢問）</value>
+  </data>
+  <data name="Ssh_PassHintAuto" xml:space="preserve">
+    <value>選填：密碼或私鑰密碼（留空則連線時詢問）</value>
+  </data>
+  <data name="Ssh_HostBeforeSave" xml:space="preserve">
+    <value>請先輸入 SSH 主機再儲存設定檔。</value>
+  </data>
+  <data name="Common_Notice" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="Ssh_ChooseKeyTitle" xml:space="preserve">
+    <value>選擇 SSH 私鑰檔案</value>
+  </data>
+  <data name="Ssh_KeyFilter" xml:space="preserve">
+    <value>SSH 私鑰|*.pem;*.key;id_*;*|All files|*.*</value>
+  </data>
+  <data name="Ssh_HostRequired" xml:space="preserve">
+    <value>請先輸入 SSH 主機（例如 192.168.1.100）。</value>
+  </data>
+  <data name="Ssh_Detecting" xml:space="preserve">
+    <value>正在連線並執行 lsblk 偵測磁碟...</value>
+  </data>
+  <data name="Ssh_DetectDone" xml:space="preserve">
+    <value>步驟 2：偵測完成（共 {0} 顆磁碟），請確認下方磁碟後按「2. 讀取此磁碟索引」。</value>
+  </data>
+  <data name="Ssh_NoDisks" xml:space="preserve">
+    <value>未從 lsblk 找到磁碟，可手動輸入裝置路徑。</value>
+  </data>
+  <data name="Ssh_ConnectCancelled" xml:space="preserve">
+    <value>已取消 SSH 連線。</value>
+  </data>
+  <data name="Ssh_DetectFailed" xml:space="preserve">
+    <value>偵測失敗，請確認 SSH 目標或認證資訊。</value>
+  </data>
+  <data name="Ssh_ConnectFailedTitle" xml:space="preserve">
+    <value>SSH 連線失敗</value>
+  </data>
+  <data name="Ssh_SetRoPrompt" xml:space="preserve">
+    <value>遠端磁碟 {0}（{1}）目前為可讀寫狀態 (RO=0)。
+是否由程式自動執行 blockdev --setro 鎖定為唯讀後再連線？
+
+（選擇「否」將取消連線，避免讀取非唯讀磁碟。）</value>
+  </data>
+  <data name="Ssh_SetRoTitle" xml:space="preserve">
+    <value>鎖定遠端磁碟為唯讀</value>
+  </data>
+  <data name="Ssh_SettingRo" xml:space="preserve">
+    <value>正在將 {0} 鎖定為唯讀 (blockdev --setro)...</value>
+  </data>
+  <data name="Ssh_SetRoFailedHint" xml:space="preserve">
+    <value>鎖定唯讀失敗，請在遠端確認權限後再試。</value>
+  </data>
+  <data name="Ssh_SetRoFailedTitle" xml:space="preserve">
+    <value>設為唯讀失敗</value>
+  </data>
+  <data name="WinDlg_Pick" xml:space="preserve">
+    <value>請選擇要唯讀檢視的實體硬碟（僅讀取原始磁區，不寫入任何資料）：</value>
+  </data>
+  <data name="WinDlg_NotAdmin" xml:space="preserve">
+    <value>⚠ 目前非系統管理員權限，若要讀取 \\.\PhysicalDrive 實體硬碟，請以系統管理員身分執行本程式。</value>
+  </data>
+  <data name="WinDlg_Detecting" xml:space="preserve">
+    <value>正在偵測本機實體硬碟...</value>
+  </data>
+  <data name="WinDlg_None" xml:space="preserve">
+    <value>（未偵測到任何實體磁碟）</value>
+  </data>
+  <data name="WinDlg_DetectFailedTitle" xml:space="preserve">
+    <value>偵測失敗</value>
+  </data>
+  <data name="Prog_UiThread" xml:space="preserve">
+    <value>UI 執行緒</value>
+  </data>
+  <data name="Prog_BackgroundThread" xml:space="preserve">
+    <value>背景執行緒</value>
+  </data>
+  <data name="Prog_LibVlcFailed" xml:space="preserve">
+    <value>無法初始化 LibVLC，請確認 libvlc 資料夾完整：
+{0}</value>
+  </data>
+  <data name="Prog_StartupFailedTitle" xml:space="preserve">
+    <value>啟動失敗</value>
+  </data>
+  <data name="Prog_UnknownError" xml:space="preserve">
+    <value>未知錯誤</value>
+  </data>
+  <data name="Prog_UnexpectedErrorTitle" xml:space="preserve">
+    <value>未預期的錯誤</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>語言:</value>
+  </data>
+  <data name="Lang_Auto" xml:space="preserve">
+    <value>自動（依系統）</value>
+  </data>
+  <data name="Lang_ZhTw" xml:space="preserve">
+    <value>繁體中文</value>
+  </data>
+  <data name="Lang_En" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Lang_RestartPrompt" xml:space="preserve">
+    <value>語言變更需重新啟動程式才會完整套用。要立即重新啟動嗎？</value>
+  </data>
+  <data name="Lang_RestartTitle" xml:space="preserve">
+    <value>變更語言</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>跟隨系統</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>淺色</value>
+  </data>
+  <data name="Policy_Auto" xml:space="preserve">
+    <value>自動 (多格流暢 / 放大高畫質)</value>
+  </data>
+  <data name="Policy_High" xml:space="preserve">
+    <value>一律高畫質主流</value>
+  </data>
+  <data name="Policy_Low" xml:space="preserve">
+    <value>一律流暢子碼流</value>
+  </data>
+  <data name="Auth_Auto" xml:space="preserve">
+    <value>自動 (金鑰 / 密碼)</value>
+  </data>
+  <data name="Auth_Key" xml:space="preserve">
+    <value>指定私鑰檔案</value>
+  </data>
+  <data name="Auth_Password" xml:space="preserve">
+    <value>密碼驗證</value>
+  </data>
+  <data name="Tile_NoSourceHint" xml:space="preserve">
+    <value>尚未載入來源
+請按上方「開啟 .img / .json / .tsv」、「開啟 MP4 資料夾」，或連線磁碟</value>
+  </data>
+  <data name="Tile_SelectHourHint" xml:space="preserve">
+    <value>請在左側選擇日期與小時以開始播放</value>
+  </data>
+  <data name="Tile_NoVideo" xml:space="preserve">
+    <value>無影像</value>
+  </data>
+  <data name="Queue_SaveListTitle" xml:space="preserve">
+    <value>匯出佇列清單</value>
+  </data>
+  <data name="Queue_LoadListTitle" xml:space="preserve">
+    <value>匯入佇列清單</value>
+  </data>
+  <data name="Queue_ListFilter" xml:space="preserve">
+    <value>佇列清單 (*.json)|*.json</value>
+  </data>
+  <data name="Queue_ListSaved" xml:space="preserve">
+    <value>已匯出 {0} 項工作到：&#10;{1}</value>
+  </data>
+  <data name="Queue_ListSaveFailed" xml:space="preserve">
+    <value>無法寫入清單檔：{0}</value>
+  </data>
+  <data name="Queue_ListLoadFailed" xml:space="preserve">
+    <value>無法讀取清單檔：{0}</value>
+  </data>
+  <data name="Queue_ListLoaded" xml:space="preserve">
+    <value>已加入 {0} 項工作。&#10;略過：索引內沒有該小時 {1} 項、與佇列重複 {2} 項、內容無效 {3} 項。</value>
+  </data>
+  <data name="Queue_ListNoSource" xml:space="preserve">
+    <value>請先載入資料來源（索引）再匯入清單，才能對應到錄影小時。</value>
+  </data>
+  <data name="Queue_ListEmpty" xml:space="preserve">
+    <value>佇列目前沒有工作可匯出。</value>
+  </data>
+  <data name="FfmpegSet_NotFound" xml:space="preserve">
+    <value>目前找不到 FFmpeg。請指定 ffmpeg.exe 的路徑，或用匯出時的提示安裝。</value>
+  </data>
+  <data name="FfmpegSet_Using" xml:space="preserve">
+    <value>目前使用：{0}&#10;來源：{1}</value>
+  </data>
+  <data name="FfmpegSet_SrcConfigured" xml:space="preserve">
+    <value>自訂路徑</value>
+  </data>
+  <data name="FfmpegSet_SrcAppFolder" xml:space="preserve">
+    <value>程式資料夾</value>
+  </data>
+  <data name="FfmpegSet_SrcPath" xml:space="preserve">
+    <value>系統 PATH</value>
+  </data>
+  <data name="FfmpegSet_SrcWinget" xml:space="preserve">
+    <value>winget 安裝位置</value>
+  </data>
+  <data name="FfmpegSet_CustomMissing" xml:space="preserve">
+    <value>指定的檔案不存在。</value>
+  </data>
+  <data name="FfmpegSet_Testing" xml:space="preserve">
+    <value>測試中…</value>
+  </data>
+  <data name="FfmpegSet_TestOk" xml:space="preserve">
+    <value>可正常執行：{0}</value>
+  </data>
+  <data name="FfmpegSet_TestFail" xml:space="preserve">
+    <value>無法執行：{0}</value>
+  </data>
+</root>

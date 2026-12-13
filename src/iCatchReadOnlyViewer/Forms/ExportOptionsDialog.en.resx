@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_lblStart.Text" xml:space="preserve">
+    <value>Start (mm:ss):</value>
+  </data>
+  <data name="_txtStart.AccessibleName" xml:space="preserve">
+    <value>Start minutes and seconds</value>
+  </data>
+  <data name="_lblEnd.Text" xml:space="preserve">
+    <value>End (mm:ss):</value>
+  </data>
+  <data name="_txtEnd.AccessibleName" xml:space="preserve">
+    <value>End minutes and seconds</value>
+  </data>
+  <data name="_btn5m.Text" xml:space="preserve">
+    <value>5 minutes from current position</value>
+  </data>
+  <data name="_btnFull.Text" xml:space="preserve">
+    <value>Reset to full hour (00:00~59:59)</value>
+  </data>
+  <data name="_chkCopy.Text" xml:space="preserve">
+    <value>Fast mux (-c:v copy: no re-encoding, done in seconds; unchecked = re-encode at a fixed FPS)</value>
+  </data>
+  <data name="_chkNoAudio.Text" xml:space="preserve">
+    <value>No audio (video only, faster muxing)</value>
+  </data>
+  <data name="_chkIncludeLowFps.Text" xml:space="preserve">
+    <value>Include low-frame-rate filler streams (≤ 5 fps)</value>
+  </data>
+  <data name="_lblDiskLimit.Text" xml:space="preserve">
+    <value>Disk usage limit (%, 100 = unlimited):</value>
+  </data>
+  <data name="_numDiskLimit.AccessibleName" xml:space="preserve">
+    <value>Disk usage limit percentage</value>
+  </data>
+  <data name="_btnCancel.Text" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="_btnOk.Text" xml:space="preserve">
+    <value>Choose folder and export</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Export MP4 Settings</value>
+  </data>
+</root>

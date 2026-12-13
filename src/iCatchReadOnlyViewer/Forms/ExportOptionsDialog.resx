@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_lblStart.Text" xml:space="preserve">
+    <value>起始 (mm:ss):</value>
+  </data>
+  <data name="_txtStart.AccessibleName" xml:space="preserve">
+    <value>起始分秒</value>
+  </data>
+  <data name="_lblEnd.Text" xml:space="preserve">
+    <value>結束 (mm:ss):</value>
+  </data>
+  <data name="_txtEnd.AccessibleName" xml:space="preserve">
+    <value>結束分秒</value>
+  </data>
+  <data name="_btn5m.Text" xml:space="preserve">
+    <value>從目前位置起 5 分鐘</value>
+  </data>
+  <data name="_btnFull.Text" xml:space="preserve">
+    <value>重設整小時 (00:00~59:59)</value>
+  </data>
+  <data name="_chkCopy.Text" xml:space="preserve">
+    <value>快速封裝 (-c:v copy，免重編碼、數秒完成；不勾選則固定 FPS 重編碼)</value>
+  </data>
+  <data name="_chkNoAudio.Text" xml:space="preserve">
+    <value>不含音訊 (no-audio，僅保留影像、加快封裝)</value>
+  </data>
+  <data name="_chkIncludeLowFps.Text" xml:space="preserve">
+    <value>包含低幀率填充串流 (≤ 5 fps)</value>
+  </data>
+  <data name="_lblDiskLimit.Text" xml:space="preserve">
+    <value>磁碟使用率上限 (%, 100=不限制)：</value>
+  </data>
+  <data name="_numDiskLimit.AccessibleName" xml:space="preserve">
+    <value>磁碟使用率上限百分比</value>
+  </data>
+  <data name="_btnCancel.Text" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="_btnOk.Text" xml:space="preserve">
+    <value>選擇資料夾並匯出</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>匯出 MP4 設定</value>
+  </data>
+  <data name="$this.Icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\icatch-dvr.ico;System.Drawing.Icon, System.Drawing</value>
+  </data>
+</root>

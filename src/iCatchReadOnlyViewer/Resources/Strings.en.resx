@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Disk_UnknownModel" xml:space="preserve">
+    <value>(unknown model)</value>
+  </data>
+  <data name="Disk_ReadOnlySuffix" xml:space="preserve">
+    <value> [read-only RO=1]</value>
+  </data>
+  <data name="Disk_NotReadOnlySuffix" xml:space="preserve">
+    <value> [⚠ not read-only]</value>
+  </data>
+  <data name="Disk_ImageName" xml:space="preserve">
+    <value>Disk image: {0}</value>
+  </data>
+  <data name="Ssh_ListFailed" xml:space="preserve">
+    <value>Unable to list remote disks (code {0}): {1}</value>
+  </data>
+  <data name="Ssh_LsblkParseFailed" xml:space="preserve">
+    <value>Unable to parse the remote lsblk JSON response: {0}</value>
+  </data>
+  <data name="Ssh_InvalidDevicePath" xml:space="preserve">
+    <value>Invalid device path: {0}</value>
+  </data>
+  <data name="Ssh_SetRoFailed" xml:space="preserve">
+    <value>Unable to set the remote disk to read-only (code {0}): {1}</value>
+  </data>
+  <data name="Ssh_AuthCancelledWindowClosed" xml:space="preserve">
+    <value>The window was closed; SSH authentication was cancelled.</value>
+  </data>
+  <data name="Ssh_KeyFileNotFound" xml:space="preserve">
+    <value>SSH private key file not found: {0}</value>
+  </data>
+  <data name="Ssh_KeyPassphraseTitle" xml:space="preserve">
+    <value>SSH private key passphrase</value>
+  </data>
+  <data name="Ssh_KeyPassphrasePrompt" xml:space="preserve">
+    <value>Enter the passphrase for private key {0}:</value>
+  </data>
+  <data name="Ssh_KeyPassphraseCancelled" xml:space="preserve">
+    <value>SSH private key passphrase entry was cancelled.</value>
+  </data>
+  <data name="Ssh_AuthTitle" xml:space="preserve">
+    <value>SSH authentication ({0}@{1})</value>
+  </data>
+  <data name="Ssh_KeyPathRequired" xml:space="preserve">
+    <value>The "Specify private key file" mode is selected; provide a valid private key path first.</value>
+  </data>
+  <data name="Ssh_PasswordLoginTitle" xml:space="preserve">
+    <value>SSH password login</value>
+  </data>
+  <data name="Ssh_PasswordPrompt" xml:space="preserve">
+    <value>Enter the SSH password for {0}@{1}:{2}:</value>
+  </data>
+  <data name="Ssh_LoginCancelled" xml:space="preserve">
+    <value>SSH login was cancelled.</value>
+  </data>
+  <data name="Ssh_HostKeyChanged" xml:space="preserve">
+    <value>⚠ Warning: the SSH fingerprint of host {0}:{1} ({2}) differs from the previously trusted record!
+
+Previous: {3}
+Current: {4}
+
+The remote host may have been reinstalled, or someone may be performing a man-in-the-middle attack.
+Trust the new fingerprint and continue connecting?</value>
+  </data>
+  <data name="Ssh_HostKeyNew" xml:space="preserve">
+    <value>First connection to host {0}:{1} ({2})
+Fingerprint: {3}
+
+Trust this SSH host and remember the fingerprint?</value>
+  </data>
+  <data name="Ssh_HostKeyChangedTitle" xml:space="preserve">
+    <value>SSH host fingerprint changed</value>
+  </data>
+  <data name="Ssh_HostKeyConfirmTitle" xml:space="preserve">
+    <value>Confirm SSH host fingerprint</value>
+  </data>
+  <data name="Ssh_PasswordRetryPrompt" xml:space="preserve">
+    <value>Password authentication failed. Re-enter the password for {0}@{1}:{2}:</value>
+  </data>
+  <data name="Ssh_KeyRejectedPrompt" xml:space="preserve">
+    <value>Key authentication was rejected. Enter the password for {0}@{1}:{2}:</value>
+  </data>
+  <data name="Ssh_HostTrustCancelled" xml:space="preserve">
+    <value>SSH host trust verification was cancelled.</value>
+  </data>
+  <data name="Ssh_ReadFailed" xml:space="preserve">
+    <value>SSH remote read failed (code {0}): {1}</value>
+  </data>
+  <data name="Ssh_ScanFailed" xml:space="preserve">
+    <value>SSH region scan failed (code {0}): {1}</value>
+  </data>
+  <data name="Win_InvalidDevicePath" xml:space="preserve">
+    <value>Not a valid Windows physical disk path: {0}</value>
+  </data>
+  <data name="Win_LocalDiskPath" xml:space="preserve">
+    <value>Local disk: {0}</value>
+  </data>
+  <data name="Win_LocalDiskModelPath" xml:space="preserve">
+    <value>Local disk: {0} ({1})</value>
+  </data>
+  <data name="Win_PowerShellStartFailed" xml:space="preserve">
+    <value>Unable to start PowerShell to enumerate disks.</value>
+  </data>
+  <data name="Win_EnumerateFailed" xml:space="preserve">
+    <value>Failed to enumerate Windows physical disks: {0}</value>
+  </data>
+  <data name="Win_AdminRequired" xml:space="preserve">
+    <value>Unable to open {0}: reading a Windows physical disk requires running this program as administrator.</value>
+  </data>
+  <data name="Win_UnknownDiskSize" xml:space="preserve">
+    <value>The physical disk size is unknown; the scan range cannot be determined automatically.</value>
+  </data>
+  <data name="Tile_StreamFormat" xml:space="preserve">
+    <value>CAM {0:D2} stream format</value>
+  </data>
+  <data name="Export_OptionsTitle" xml:space="preserve">
+    <value>Export MP4 Settings ({0:yyyy-MM-dd HH:00})</value>
+  </data>
+  <data name="Export_FiveMinFromCurrent" xml:space="preserve">
+    <value>5 minutes from current position ({0:D2}:{1:D2})</value>
+  </data>
+  <data name="Export_DiskHintRecommended" xml:space="preserve">
+    <value>{0} (recommended limit: {1}%)</value>
+  </data>
+  <data name="Export_TimeFormatInvalid" xml:space="preserve">
+    <value>Enter the time as mm:ss (00:00 ~ 59:59).</value>
+  </data>
+  <data name="Common_FormatError" xml:space="preserve">
+    <value>Format error</value>
+  </data>
+  <data name="Export_EndMustBeAfterStart" xml:space="preserve">
+    <value>The end time must be later than the start time.</value>
+  </data>
+  <data name="Export_RangeError" xml:space="preserve">
+    <value>Range error</value>
+  </data>
+  <data name="Export_DiskHintRecommendedAlt" xml:space="preserve">
+    <value>{0} (recommended limit: {1}%)</value>
+  </data>
+  <data name="Queue_ChooseFolder" xml:space="preserve">
+    <value>Choose the batch MP4 export folder</value>
+  </data>
+  <data name="Queue_NoHoursInRange" xml:space="preserve">
+    <value>No recording-hour index was found in the specified range.</value>
+  </data>
+  <data name="Queue_NoMatchingTitle" xml:space="preserve">
+    <value>No matching hours</value>
+  </data>
+  <data name="Queue_NoUnindexedToAdd" xml:space="preserve">
+    <value>There are no unindexed / recovered hours that have not been queued (run a full-disk scan first, or import a .json / .tsv).</value>
+  </data>
+  <data name="Queue_AllAlreadyQueued" xml:space="preserve">
+    <value>All detected hours are already queued (or no index is loaded).</value>
+  </data>
+  <data name="Queue_NothingAddedTitle" xml:space="preserve">
+    <value>Nothing added</value>
+  </data>
+  <data name="Queue_SelectHourFirst" xml:space="preserve">
+    <value>Select a recording hour on the left side of the main window first.</value>
+  </data>
+  <data name="Queue_NoHourSelectedTitle" xml:space="preserve">
+    <value>No hour selected</value>
+  </data>
+  <data name="Queue_RetryPrompt" xml:space="preserve">
+    <value>The "Output folder" above ({0}) differs from the original path of some retried items.
+Update the output path of the retried items to "{0}" as well?
+
+• [Yes] Update to the new path and reset to waiting
+• [No] Keep the original path and reset to waiting
+• [Cancel] Do not retry</value>
+  </data>
+  <data name="Queue_RetryTitle" xml:space="preserve">
+    <value>Retry failed / cancelled items</value>
+  </data>
+  <data name="Queue_ApplyScopePrompt" xml:space="preserve">
+    <value>{0} item(s) are currently selected in the list.
+Which scope should "{1}" be applied to?
+
+• [Yes] Only the selected unfinished items
+• [No] All unfinished items (waiting / failed / cancelled)
+• [Cancel] Make no changes</value>
+  </data>
+  <data name="Queue_ApplyOutDirTitle" xml:space="preserve">
+    <value>Apply output folder</value>
+  </data>
+  <data name="Queue_OutDirUpdated" xml:space="preserve">
+    <value>Updated the output folder of {0:N0} unfinished item(s) to:
+{1}</value>
+  </data>
+  <data name="Queue_NothingToUpdate" xml:space="preserve">
+    <value>There are no unfinished items to update (completed or running items are not changed).</value>
+  </data>
+  <data name="Queue_ApplyDoneTitle" xml:space="preserve">
+    <value>Applied</value>
+  </data>
+  <data name="Queue_ProgressActive" xml:space="preserve">
+    <value>Progress: {0} / {1} | ▶ Processing: {2} ({3})</value>
+  </data>
+  <data name="Queue_Progress" xml:space="preserve">
+    <value>Progress: {0} / {1}</value>
+  </data>
+  <data name="Export_Streaming" xml:space="preserve">
+    <value>Reading stream...</value>
+  </data>
+  <data name="Export_StreamingMiB" xml:space="preserve">
+    <value>Reading stream ({0} MiB)...</value>
+  </data>
+  <data name="Export_Muxing" xml:space="preserve">
+    <value>FFmpeg muxing (CAM {0:D2}, {1}/{2})...</value>
+  </data>
+  <data name="Export_FfmpegStartFailed" xml:space="preserve">
+    <value>Unable to start ffmpeg</value>
+  </data>
+  <data name="Export_FfmpegFailed" xml:space="preserve">
+    <value>FFmpeg failed: {0}</value>
+  </data>
+  <data name="Export_QueueRunning" xml:space="preserve">
+    <value>The export queue is running. Stop the queue before exporting a single item.</value>
+  </data>
+  <data name="Queue_RunningTitle" xml:space="preserve">
+    <value>Export queue running</value>
+  </data>
+  <data name="Export_ChooseFolder" xml:space="preserve">
+    <value>Choose the MP4 export folder</value>
+  </data>
+  <data name="Export_ExportingTo" xml:space="preserve">
+    <value>Exporting {0} to {1}...</value>
+  </data>
+  <data name="Export_ExportingMsg" xml:space="preserve">
+    <value>Exporting {0}: {1}</value>
+  </data>
+  <data name="Export_SkippedSuffix" xml:space="preserve">
+    <value> ({0} segment(s) skipped, undecodable/corrupt data: {1})</value>
+  </data>
+  <data name="Export_Done" xml:space="preserve">
+    <value>Export complete: {0} MP4 file(s) ({1} audio track(s)) saved to {2}</value>
+  </data>
+  <data name="Export_Cancelled" xml:space="preserve">
+    <value>Export cancelled.</value>
+  </data>
+  <data name="Export_FailedTitle" xml:space="preserve">
+    <value>Export failed</value>
+  </data>
+  <data name="Export_FailedStatus" xml:space="preserve">
+    <value>Export failed.</value>
+  </data>
+  <data name="Export_DiskFull" xml:space="preserve">
+    <value>Not enough space on drive {0} (usage {1:F1}% ≥ limit {2}%, {3:F2} GiB free). The export has been stopped.</value>
+  </data>
+  <data name="Disk_NoOutputFolder" xml:space="preserve">
+    <value>No output folder specified; recommended limit is 75%–80% for system drives and 85%–90% for dedicated large drives.</value>
+  </data>
+  <data name="Disk_UncPath" xml:space="preserve">
+    <value>Detected a network path (UNC): free space cannot be detected locally; watch the remote space manually.</value>
+  </data>
+  <data name="Disk_UnknownDestination" xml:space="preserve">
+    <value>Unable to identify the destination drive.</value>
+  </data>
+  <data name="Disk_KindFixed" xml:space="preserve">
+    <value>Local disk</value>
+  </data>
+  <data name="Disk_KindRemovable" xml:space="preserve">
+    <value>Removable / external</value>
+  </data>
+  <data name="Disk_KindNetwork" xml:space="preserve">
+    <value>Network drive</value>
+  </data>
+  <data name="Disk_KindRam" xml:space="preserve">
+    <value>RAM disk</value>
+  </data>
+  <data name="Disk_NoQuotaCheck" xml:space="preserve">
+    <value>{0} ({1}): remote quota cannot be checked; reserve space yourself.</value>
+  </data>
+  <data name="Disk_NotReady" xml:space="preserve">
+    <value>{0} ({1}): the drive is not ready.</value>
+  </data>
+  <data name="Disk_RoleSystem" xml:space="preserve">
+    <value>system drive: 75%–80% recommended</value>
+  </data>
+  <data name="Disk_RoleLargeData" xml:space="preserve">
+    <value>large data drive: 85%–90% recommended</value>
+  </data>
+  <data name="Disk_RoleGeneral" xml:space="preserve">
+    <value>general / SSD: 80% recommended</value>
+  </data>
+  <data name="Disk_Fat32Warning" xml:space="preserve">
+    <value>⚠ FAT32 limits files to 4 GiB; use NTFS/exFAT instead</value>
+  </data>
+  <data name="Disk_LimitReached" xml:space="preserve">
+    <value>⚠ The configured limit of {0}% has been reached</value>
+  </data>
+  <data name="Disk_NoteSeparator" xml:space="preserve">
+    <value> | </value>
+  </data>
+  <data name="Disk_NoteJoin" xml:space="preserve">
+    <value>; </value>
+  </data>
+  <data name="Disk_Summary" xml:space="preserve">
+    <value>{0} [{1}{2} · {3}] {4:F1}/{5:F0} GiB free ({6:F1}% used, {7}){8}</value>
+  </data>
+  <data name="Disk_SystemSuffix" xml:space="preserve">
+    <value>/system</value>
+  </data>
+  <data name="Disk_DetectFailed" xml:space="preserve">
+    <value>Unable to detect destination drive information; check that the path is valid.</value>
+  </data>
+  <data name="Ffmpeg_WingetTitle" xml:space="preserve">
+    <value>Install FFmpeg via winget (recommended)</value>
+  </data>
+  <data name="Ffmpeg_WingetDesc" xml:space="preserve">
+    <value>Open a terminal and run winget install Gyan.FFmpeg</value>
+  </data>
+  <data name="Ffmpeg_WebTitle" xml:space="preserve">
+    <value>Go to the official FFmpeg download page</value>
+  </data>
+  <data name="Ffmpeg_WebDesc" xml:space="preserve">
+    <value>Open https://ffmpeg.org/download.html</value>
+  </data>
+  <data name="Ffmpeg_BrowseTitle" xml:space="preserve">
+    <value>Choose an installed ffmpeg.exe manually...</value>
+  </data>
+  <data name="Ffmpeg_BrowseDesc" xml:space="preserve">
+    <value>Pick an existing local ffmpeg.exe and remember its path</value>
+  </data>
+  <data name="Ffmpeg_MissingCaption" xml:space="preserve">
+    <value>FFmpeg missing</value>
+  </data>
+  <data name="Ffmpeg_MissingHeading" xml:space="preserve">
+    <value>FFmpeg was not found; MP4 videos cannot be muxed</value>
+  </data>
+  <data name="Ffmpeg_MissingText" xml:space="preserve">
+    <value>Exporting MP4 requires FFmpeg. You can install it with winget, download it from the official site, or pick an existing ffmpeg.exe:</value>
+  </data>
+  <data name="Ffmpeg_WingetOpened" xml:space="preserve">
+    <value>The winget installation window was opened. After installation completes, click "Export this hour as MP4" again.</value>
+  </data>
+  <data name="Ffmpeg_ChooseExe" xml:space="preserve">
+    <value>Choose ffmpeg.exe</value>
+  </data>
+  <data name="Job_Waiting" xml:space="preserve">
+    <value>Waiting</value>
+  </data>
+  <data name="Queue_ButtonText" xml:space="preserve">
+    <value>Export queue...</value>
+  </data>
+  <data name="Queue_NoWaitingJobs" xml:space="preserve">
+    <value>There are no "Waiting" export jobs in the queue.</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Export queue</value>
+  </data>
+  <data name="Queue_PreparingStream" xml:space="preserve">
+    <value>Preparing stream...</value>
+  </data>
+  <data name="Queue_ButtonProgress" xml:space="preserve">
+    <value>Export queue ({0}/{1})</value>
+  </data>
+  <data name="Queue_StatusProgress" xml:space="preserve">
+    <value>Queue export ({0}/{1}): {2}</value>
+  </data>
+  <data name="Queue_JobDone" xml:space="preserve">
+    <value>Done: {0} MP4 file(s) ({1} audio track(s))</value>
+  </data>
+  <data name="Job_Cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="Queue_DiskFullTitle" xml:space="preserve">
+    <value>Not enough disk space; queue stopped</value>
+  </data>
+  <data name="Queue_Stopped" xml:space="preserve">
+    <value>Export queue stopped.</value>
+  </data>
+  <data name="Queue_Finished" xml:space="preserve">
+    <value>Export queue finished.</value>
+  </data>
+  <data name="Job_FullHour" xml:space="preserve">
+    <value>{0:yyyy-MM-dd HH:00} (full hour)</value>
+  </data>
+  <data name="Job_Streaming" xml:space="preserve">
+    <value>Reading stream</value>
+  </data>
+  <data name="Job_Muxing" xml:space="preserve">
+    <value>FFmpeg muxing</value>
+  </data>
+  <data name="Job_Completed" xml:space="preserve">
+    <value>Completed</value>
+  </data>
+  <data name="Job_Failed" xml:space="preserve">
+    <value>Failed</value>
+  </data>
+  <data name="Tile_Zoom" xml:space="preserve">
+    <value>Zoom</value>
+  </data>
+  <data name="Audio_Mute" xml:space="preserve">
+    <value>Mute</value>
+  </data>
+  <data name="Tile_BackToGrid" xml:space="preserve">
+    <value>Back to grid</value>
+  </data>
+  <data name="Mp4_Scanning" xml:space="preserve">
+    <value>Scanning MP4 folder: {0}...</value>
+  </data>
+  <data name="Mp4_FolderLabel" xml:space="preserve">
+    <value>MP4 folder: {0}</value>
+  </data>
+  <data name="Mp4_Loaded" xml:space="preserve">
+    <value>Loaded {0:N0} MP4 file(s) ({1:N0} hours / {2} camera(s)). Select an hour on the left to play.</value>
+  </data>
+  <data name="Mp4_NoneFound" xml:space="preserve">
+    <value>No MP4 files matching the DVR naming scheme were found in the folder: {0}</value>
+  </data>
+  <data name="Mp4_PlayingEvent" xml:space="preserve">
+    <value>Playing event MP4: CAM {0:D2} ({1:HH:mm:ss}). Use each tile's drop-down to switch back to the full hour.</value>
+  </data>
+  <data name="Mp4_Playing" xml:space="preserve">
+    <value>Playing MP4: {0:yyyy-MM-dd HH:mm:ss} ({1}x).</value>
+  </data>
+  <data name="Tile_TitleEvent" xml:space="preserve">
+    <value>CAM {0:D2} · [playing event]</value>
+  </data>
+  <data name="Play_Mp4RateChanged" xml:space="preserve">
+    <value>MP4 playback speed switched to {0}x.</value>
+  </data>
+  <data name="Play_PauseAll" xml:space="preserve">
+    <value>Pause all</value>
+  </data>
+  <data name="Play_ResumeAll" xml:space="preserve">
+    <value>Resume all</value>
+  </data>
+  <data name="Play_RateChanged" xml:space="preserve">
+    <value>Playback speed switched to {0}x ({1}).</value>
+  </data>
+  <data name="Play_KeyframesOnly" xml:space="preserve">
+    <value>key-frame fast-forward only</value>
+  </data>
+  <data name="Play_AllFrames" xml:space="preserve">
+    <value>all frames</value>
+  </data>
+  <data name="Play_Ended" xml:space="preserve">
+    <value>{0} / {1} ({2} · finished)</value>
+  </data>
+  <data name="Play_HourNotFound" xml:space="preserve">
+    <value>No index record was found for {0:yyyy-MM-dd HH:00} (if this period may lie in an unindexed region, click "Scan unindexed regions" first).</value>
+  </data>
+  <data name="Play_HourNotFoundTitle" xml:space="preserve">
+    <value>Hour not found</value>
+  </data>
+  <data name="Src_IndexLabel" xml:space="preserve">
+    <value>Index: {0}</value>
+  </data>
+  <data name="Src_CandidatesLabel" xml:space="preserve">
+    <value>Candidate list: {0}</value>
+  </data>
+  <data name="Src_JsonNoRecords" xml:space="preserve">
+    <value>This JSON file has no valid index records.</value>
+  </data>
+  <data name="Src_VirtualIndexTitle" xml:space="preserve">
+    <value>Virtual index</value>
+  </data>
+  <data name="Src_VirtualLoaded" xml:space="preserve">
+    <value>Loaded {0} virtual index record(s) from {1} ({2} hours in total)</value>
+  </data>
+  <data name="Src_OpenToPlaySuffix" xml:space="preserve">
+    <value>; open the matching disk or image to play the video.</value>
+  </data>
+  <data name="Src_Period" xml:space="preserve">
+    <value>.</value>
+  </data>
+  <data name="Src_VirtualReadFailed" xml:space="preserve">
+    <value>Failed to read the virtual index: {0}</value>
+  </data>
+  <data name="Common_Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Src_TsvEmpty" xml:space="preserve">
+    <value>This TSV file is empty.</value>
+  </data>
+  <data name="Src_CandidatesTitle" xml:space="preserve">
+    <value>Candidate list</value>
+  </data>
+  <data name="Src_TsvBadColumns" xml:space="preserve">
+    <value>The TSV columns do not match (range_start, range_end, and first_timestamp_us or hour are required).</value>
+  </data>
+  <data name="Src_TsvImported" xml:space="preserve">
+    <value>Imported {1:N0} missing hour(s) from {0} (skipped {2:N0} existing hour(s); {3:N0} hours in total)</value>
+  </data>
+  <data name="Src_OpenToPlayExportSuffix" xml:space="preserve">
+    <value>; open the matching disk or image to play / export.</value>
+  </data>
+  <data name="Src_TsvReadFailed" xml:space="preserve">
+    <value>Failed to read the candidate-list TSV: {0}</value>
+  </data>
+  <data name="Src_NoRecent" xml:space="preserve">
+    <value>(no recent items)</value>
+  </data>
+  <data name="Src_FileNotFound" xml:space="preserve">
+    <value>File not found: {0}</value>
+  </data>
+  <data name="Src_RecentTitle" xml:space="preserve">
+    <value>Recent</value>
+  </data>
+  <data name="Src_FolderNotFound" xml:space="preserve">
+    <value>Folder not found: {0}</value>
+  </data>
+  <data name="Src_ClearRecent" xml:space="preserve">
+    <value>Clear recent items</value>
+  </data>
+  <data name="Src_RecentCleared" xml:space="preserve">
+    <value>Recent items cleared.</value>
+  </data>
+  <data name="Src_ClearSecrets" xml:space="preserve">
+    <value>Clear all remembered SSH passwords</value>
+  </data>
+  <data name="Src_ClearSecretsConfirm" xml:space="preserve">
+    <value>Clear all remembered SSH passwords on this machine (including those in the settings file)?</value>
+  </data>
+  <data name="Src_ClearSecretsTitle" xml:space="preserve">
+    <value>Clear SSH passwords</value>
+  </data>
+  <data name="Src_SecretsCleared" xml:space="preserve">
+    <value>All remembered SSH passwords on this machine were cleared.</value>
+  </data>
+  <data name="Src_DisconnectStopsQueue" xml:space="preserve">
+    <value>The export queue is running. Disconnecting will stop and clear the current export queue. Continue?</value>
+  </data>
+  <data name="Src_NoSource" xml:space="preserve">
+    <value>No source loaded</value>
+  </data>
+  <data name="Src_Disconnected" xml:space="preserve">
+    <value>The SSH connection was closed / the source was released. Select a data source again.</value>
+  </data>
+  <data name="Src_SwitchStopsQueue" xml:space="preserve">
+    <value>The export queue is running. Switching the source will stop and clear the current export queue. Continue?</value>
+  </data>
+  <data name="Src_ReadingIndex" xml:space="preserve">
+    <value>Reading the 16 MiB index region from {0}...</value>
+  </data>
+  <data name="Src_LoadedHours" xml:space="preserve">
+    <value>Loaded {0} recording hour(s) ({1} day(s))</value>
+  </data>
+  <data name="Src_KeptVirtual" xml:space="preserve">
+    <value> (including {0} preserved virtual index record(s))</value>
+  </data>
+  <data name="Src_PickHint" xml:space="preserve">
+    <value>. Select an hour on the left or enter a time to seek.</value>
+  </data>
+  <data name="Src_NoValidIndex" xml:space="preserve">
+    <value>No valid iCATCH HOUR_ index was found in the first 16 MiB.</value>
+  </data>
+  <data name="Src_LoadCancelled" xml:space="preserve">
+    <value>Loading the source was cancelled.</value>
+  </data>
+  <data name="Src_IndexReadFailed" xml:space="preserve">
+    <value>Failed to read the index.</value>
+  </data>
+  <data name="Src_ReadFailedTitle" xml:space="preserve">
+    <value>Read failed</value>
+  </data>
+  <data name="Src_DiskEnd" xml:space="preserve">
+    <value>end of disk</value>
+  </data>
+  <data name="Src_ApproxGiB" xml:space="preserve">
+    <value> (about {0:F1} GiB)</value>
+  </data>
+  <data name="Src_ScanModePrompt" xml:space="preserve">
+    <value>Choose the unindexed-data scan mode (read-only; nothing is written to the source disk):
+
+• [Yes] Full-disk scan (16 MiB to the end of the disk, block by block with no skipping; finds all unindexed hours and short event clips; takes longer, can be stopped at any time with "Cancel scan")
+• [No] Quick sampling of the largest unindexed region ({0:F2} GiB to {1}{2}, sampling 2 MiB every 16 MiB)
+• [Cancel] Do not scan</value>
+  </data>
+  <data name="Src_ScanTitle" xml:space="preserve">
+    <value>Scan unindexed regions</value>
+  </data>
+  <data name="Src_ModeFull" xml:space="preserve">
+    <value>full-disk scan</value>
+  </data>
+  <data name="Src_ModeQuick" xml:space="preserve">
+    <value>quick region scan</value>
+  </data>
+  <data name="Src_Scanning" xml:space="preserve">
+    <value>Running {0}: {1}% ({2} hour(s) found)...</value>
+  </data>
+  <data name="Src_ScanDone" xml:space="preserve">
+    <value>Unindexed-region scan complete: {0} new hour(s) found ({1} hours / {2} days in total).</value>
+  </data>
+  <data name="Src_ScanCancelled" xml:space="preserve">
+    <value>The unindexed-region scan was cancelled.</value>
+  </data>
+  <data name="Src_ScanFailedTitle" xml:space="preserve">
+    <value>Scan failed</value>
+  </data>
+  <data name="Src_ScanFailed" xml:space="preserve">
+    <value>The unindexed-region scan failed.</value>
+  </data>
+  <data name="Src_SaveIndexTitle" xml:space="preserve">
+    <value>Save virtual index JSON</value>
+  </data>
+  <data name="Src_IndexSaved" xml:space="preserve">
+    <value>Exported {0} index record(s) to {1}</value>
+  </data>
+  <data name="Src_IndexWriteFailed" xml:space="preserve">
+    <value>Unable to write the index file: {0}</value>
+  </data>
+  <data name="Cal_MonthFormat" xml:space="preserve">
+    <value>{0:MMMM yyyy}</value>
+  </data>
+  <data name="Stream_NoSource" xml:space="preserve">
+    <value>A virtual index is loaded, but the matching disk or image has not been opened.
+Open a data source with "Open image", "Windows physical disk" or "SSH remote disk" first.</value>
+  </data>
+  <data name="Stream_NoSourceTitle" xml:space="preserve">
+    <value>No data source open</value>
+  </data>
+  <data name="Stream_PlayingEvent" xml:space="preserve">
+    <value>Playing event CAM {0:D2} ({1:HH:mm:ss}, {2}); it will switch back to the continuous stream when finished.</value>
+  </data>
+  <data name="Stream_SeekCached" xml:space="preserve">
+    <value>Seeking from cache to {0:yyyy-MM-dd HH:mm:ss}...</value>
+  </data>
+  <data name="Stream_PlayingCached" xml:space="preserve">
+    <value>Playing {0:yyyy-MM-dd HH:mm:ss} (all frames of this hour are cached; drag the position freely).</value>
+  </data>
+  <data name="Stream_StreamingWindow" xml:space="preserve">
+    <value>Streaming {0:yyyy-MM-dd HH:mm:ss} (window {1} MiB)...</value>
+  </data>
+  <data name="Stream_StreamingProgress" xml:space="preserve">
+    <value>Streaming {0:yyyy-MM-dd HH:00} ({1} / {2} MiB, {3:N0} frame(s) received)...</value>
+  </data>
+  <data name="Stream_Stopped" xml:space="preserve">
+    <value>Streaming stopped.</value>
+  </data>
+  <data name="Stream_Error" xml:space="preserve">
+    <value>Streaming error: {0}</value>
+  </data>
+  <data name="Stream_Done" xml:space="preserve">
+    <value>{0:yyyy-MM-dd HH:00} streaming complete ({1:N0} video frame(s) / {2:N0} audio packet(s), cached).</value>
+  </data>
+  <data name="Stream_CacheLimit" xml:space="preserve">
+    <value>This hour exceeds the in-memory cache limit ({0} GiB). Use "Export this hour as MP4" or shorten the range.</value>
+  </data>
+  <data name="Stream_EventFinished" xml:space="preserve">
+    <value>CAM {0:D2}: the event finished; switched back to the continuous stream.</value>
+  </data>
+  <data name="Seg_EventLabel" xml:space="preserve">
+    <value>CAM {0:D2} {1:HH:mm:ss} (event, {2}x{3})</value>
+  </data>
+  <data name="Seg_EventDetail" xml:space="preserve">
+    <value>Event {0:HH:mm:ss} · {1}x{2} · {3}</value>
+  </data>
+  <data name="Seg_ProfileLabel" xml:space="preserve">
+    <value>{0} {1}x{2}@{3}fps · {4}</value>
+  </data>
+  <data name="Seg_Full" xml:space="preserve">
+    <value>full</value>
+  </data>
+  <data name="Seg_Fragment" xml:space="preserve">
+    <value>clip</value>
+  </data>
+  <data name="Open_Filter" xml:space="preserve">
+    <value>Disk images, virtual indexes or candidate lists|*.img;*.bin;*.dd;*.json;*.tsv|Disk Images|*.img;*.bin;*.dd|Virtual Index JSON|*.json|Fullscan Candidates TSV|*.tsv|All files|*.*</value>
+  </data>
+  <data name="Open_Mp4FolderDesc" xml:space="preserve">
+    <value>Choose the exported DVR MP4 folder (FullHours / Events subfolders are supported)</value>
+  </data>
+  <data name="Open_DropNotFound" xml:space="preserve">
+    <value>The dropped file or folder was not found.</value>
+  </data>
+  <data name="Open_FailedTitle" xml:space="preserve">
+    <value>Unable to open</value>
+  </data>
+  <data name="Sidebar_Hide" xml:space="preserve">
+    <value>Hide sidebar</value>
+  </data>
+  <data name="Sidebar_Show" xml:space="preserve">
+    <value>Show sidebar</value>
+  </data>
+  <data name="Main_Closing" xml:space="preserve">
+    <value>Stopping background tasks and closing the window...</value>
+  </data>
+  <data name="Ssh_NewProfilePlaceholder" xml:space="preserve">
+    <value>(new connection)</value>
+  </data>
+  <data name="Ssh_PassHintKey" xml:space="preserve">
+    <value>Optional: private key passphrase (leave empty for an unencrypted key)</value>
+  </data>
+  <data name="Ssh_PassHintPassword" xml:space="preserve">
+    <value>SSH login password (leave empty to be asked when connecting)</value>
+  </data>
+  <data name="Ssh_PassHintAuto" xml:space="preserve">
+    <value>Optional: password or key passphrase (leave empty to be asked when connecting)</value>
+  </data>
+  <data name="Ssh_HostBeforeSave" xml:space="preserve">
+    <value>Enter the SSH host before saving a profile.</value>
+  </data>
+  <data name="Common_Notice" xml:space="preserve">
+    <value>Notice</value>
+  </data>
+  <data name="Ssh_ChooseKeyTitle" xml:space="preserve">
+    <value>Choose an SSH private key file</value>
+  </data>
+  <data name="Ssh_KeyFilter" xml:space="preserve">
+    <value>SSH private key|*.pem;*.key;id_*;*|All files|*.*</value>
+  </data>
+  <data name="Ssh_HostRequired" xml:space="preserve">
+    <value>Enter the SSH host first (for example 192.168.1.100).</value>
+  </data>
+  <data name="Ssh_Detecting" xml:space="preserve">
+    <value>Connecting and running lsblk to detect disks...</value>
+  </data>
+  <data name="Ssh_DetectDone" xml:space="preserve">
+    <value>Step 2: detection complete ({0} disk(s)). Verify the disk below, then click "2. Read index of this disk".</value>
+  </data>
+  <data name="Ssh_NoDisks" xml:space="preserve">
+    <value>No disks were found by lsblk; you can enter the device path manually.</value>
+  </data>
+  <data name="Ssh_ConnectCancelled" xml:space="preserve">
+    <value>The SSH connection was cancelled.</value>
+  </data>
+  <data name="Ssh_DetectFailed" xml:space="preserve">
+    <value>Detection failed; check the SSH target or credentials.</value>
+  </data>
+  <data name="Ssh_ConnectFailedTitle" xml:space="preserve">
+    <value>SSH connection failed</value>
+  </data>
+  <data name="Ssh_SetRoPrompt" xml:space="preserve">
+    <value>Remote disk {0} ({1}) is currently writable (RO=0).
+Lock it read-only automatically with blockdev --setro before connecting?
+
+(Choosing "No" cancels the connection so that a non-read-only disk is never read.)</value>
+  </data>
+  <data name="Ssh_SetRoTitle" xml:space="preserve">
+    <value>Lock the remote disk read-only</value>
+  </data>
+  <data name="Ssh_SettingRo" xml:space="preserve">
+    <value>Locking {0} read-only (blockdev --setro)...</value>
+  </data>
+  <data name="Ssh_SetRoFailedHint" xml:space="preserve">
+    <value>Failed to lock read-only; check the permissions on the remote host and try again.</value>
+  </data>
+  <data name="Ssh_SetRoFailedTitle" xml:space="preserve">
+    <value>Failed to set read-only</value>
+  </data>
+  <data name="WinDlg_Pick" xml:space="preserve">
+    <value>Select the physical disk to view read-only (raw sectors are only read; nothing is written):</value>
+  </data>
+  <data name="WinDlg_NotAdmin" xml:space="preserve">
+    <value>⚠ Not running as administrator. To read a \\.\PhysicalDrive disk, run this program as administrator.</value>
+  </data>
+  <data name="WinDlg_Detecting" xml:space="preserve">
+    <value>Detecting local physical disks...</value>
+  </data>
+  <data name="WinDlg_None" xml:space="preserve">
+    <value>(no physical disks detected)</value>
+  </data>
+  <data name="WinDlg_DetectFailedTitle" xml:space="preserve">
+    <value>Detection failed</value>
+  </data>
+  <data name="Prog_UiThread" xml:space="preserve">
+    <value>UI thread</value>
+  </data>
+  <data name="Prog_BackgroundThread" xml:space="preserve">
+    <value>background thread</value>
+  </data>
+  <data name="Prog_LibVlcFailed" xml:space="preserve">
+    <value>Unable to initialize LibVLC; make sure the libvlc folder is complete:
+{0}</value>
+  </data>
+  <data name="Prog_StartupFailedTitle" xml:space="preserve">
+    <value>Startup failed</value>
+  </data>
+  <data name="Prog_UnknownError" xml:space="preserve">
+    <value>Unknown error</value>
+  </data>
+  <data name="Prog_UnexpectedErrorTitle" xml:space="preserve">
+    <value>Unexpected error</value>
+  </data>
+  <data name="Lang_Label" xml:space="preserve">
+    <value>Language:</value>
+  </data>
+  <data name="Lang_Auto" xml:space="preserve">
+    <value>Automatic (system)</value>
+  </data>
+  <data name="Lang_ZhTw" xml:space="preserve">
+    <value>繁體中文 (Traditional Chinese)</value>
+  </data>
+  <data name="Lang_En" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Lang_RestartPrompt" xml:space="preserve">
+    <value>The language change takes full effect after the program restarts. Restart now?</value>
+  </data>
+  <data name="Lang_RestartTitle" xml:space="preserve">
+    <value>Change language</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Follow system</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Policy_Auto" xml:space="preserve">
+    <value>Auto (smooth in grid / high quality when zoomed)</value>
+  </data>
+  <data name="Policy_High" xml:space="preserve">
+    <value>Always high-quality main stream</value>
+  </data>
+  <data name="Policy_Low" xml:space="preserve">
+    <value>Always smooth sub-stream</value>
+  </data>
+  <data name="Auth_Auto" xml:space="preserve">
+    <value>Automatic (key / password)</value>
+  </data>
+  <data name="Auth_Key" xml:space="preserve">
+    <value>Specify private key file</value>
+  </data>
+  <data name="Auth_Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Tile_NoSourceHint" xml:space="preserve">
+    <value>No source loaded
+Use the buttons above to open an image, an MP4 folder, or connect to a disk</value>
+  </data>
+  <data name="Tile_SelectHourHint" xml:space="preserve">
+    <value>Pick a date and hour on the left to start playback</value>
+  </data>
+  <data name="Tile_NoVideo" xml:space="preserve">
+    <value>No video</value>
+  </data>
+  <data name="Queue_SaveListTitle" xml:space="preserve">
+    <value>Save queue list</value>
+  </data>
+  <data name="Queue_LoadListTitle" xml:space="preserve">
+    <value>Load queue list</value>
+  </data>
+  <data name="Queue_ListFilter" xml:space="preserve">
+    <value>Queue list (*.json)|*.json</value>
+  </data>
+  <data name="Queue_ListSaved" xml:space="preserve">
+    <value>Saved {0} job(s) to:&#10;{1}</value>
+  </data>
+  <data name="Queue_ListSaveFailed" xml:space="preserve">
+    <value>Could not write the list file: {0}</value>
+  </data>
+  <data name="Queue_ListLoadFailed" xml:space="preserve">
+    <value>Could not read the list file: {0}</value>
+  </data>
+  <data name="Queue_ListLoaded" xml:space="preserve">
+    <value>Added {0} job(s).&#10;Skipped: hour not in the current index {1}, duplicates {2}, invalid {3}.</value>
+  </data>
+  <data name="Queue_ListNoSource" xml:space="preserve">
+    <value>Load a source (index) first so the listed hours can be matched.</value>
+  </data>
+  <data name="Queue_ListEmpty" xml:space="preserve">
+    <value>The queue is empty; nothing to save.</value>
+  </data>
+  <data name="FfmpegSet_NotFound" xml:space="preserve">
+    <value>FFmpeg was not found. Specify the path to ffmpeg.exe, or install it from the prompt shown when exporting.</value>
+  </data>
+  <data name="FfmpegSet_Using" xml:space="preserve">
+    <value>In use: {0}&#10;Source: {1}</value>
+  </data>
+  <data name="FfmpegSet_SrcConfigured" xml:space="preserve">
+    <value>custom path</value>
+  </data>
+  <data name="FfmpegSet_SrcAppFolder" xml:space="preserve">
+    <value>application folder</value>
+  </data>
+  <data name="FfmpegSet_SrcPath" xml:space="preserve">
+    <value>system PATH</value>
+  </data>
+  <data name="FfmpegSet_SrcWinget" xml:space="preserve">
+    <value>winget install location</value>
+  </data>
+  <data name="FfmpegSet_CustomMissing" xml:space="preserve">
+    <value>The specified file does not exist.</value>
+  </data>
+  <data name="FfmpegSet_Testing" xml:space="preserve">
+    <value>Testing...</value>
+  </data>
+  <data name="FfmpegSet_TestOk" xml:space="preserve">
+    <value>Works: {0}</value>
+  </data>
+  <data name="FfmpegSet_TestFail" xml:space="preserve">
+    <value>Could not run: {0}</value>
+  </data>
+</root>

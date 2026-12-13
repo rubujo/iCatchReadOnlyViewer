@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_listView.AccessibleName" xml:space="preserve">
+    <value>Export queue list</value>
+  </data>
+  <data name="_colRange.Text" xml:space="preserve">
+    <value>Period / Range</value>
+  </data>
+  <data name="_colStatus.Text" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="_colDetail.Text" xml:space="preserve">
+    <value>Progress / Message</value>
+  </data>
+  <data name="_colOutputDir.Text" xml:space="preserve">
+    <value>Output folder</value>
+  </data>
+  <data name="_lblFrom.Text" xml:space="preserve">
+    <value>From:</value>
+  </data>
+  <data name="_dtpFrom.AccessibleName" xml:space="preserve">
+    <value>Start time (Taipei)</value>
+  </data>
+  <data name="_lblTo.Text" xml:space="preserve">
+    <value>To:</value>
+  </data>
+  <data name="_dtpTo.AccessibleName" xml:space="preserve">
+    <value>End time (Taipei)</value>
+  </data>
+  <data name="_btnAddRange.Text" xml:space="preserve">
+    <value>Add range</value>
+  </data>
+  <data name="_btnAddCurrent.Text" xml:space="preserve">
+    <value>+ Add current hour</value>
+  </data>
+  <data name="_btnAddAllDetected.Text" xml:space="preserve">
+    <value>+ Add all detected</value>
+  </data>
+  <data name="_btnAddUnindexedOnly.Text" xml:space="preserve">
+    <value>+ Add unindexed / recovered only</value>
+  </data>
+  <data name="_lblOutputDir.Text" xml:space="preserve">
+    <value>Output folder:</value>
+  </data>
+  <data name="_txtOutputDir.AccessibleName" xml:space="preserve">
+    <value>Output folder</value>
+  </data>
+  <data name="_btnBrowse.Text" xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="_btnApplyOutDir.Text" xml:space="preserve">
+    <value>Apply to queue</value>
+  </data>
+  <data name="_chkFastCopy.Text" xml:space="preserve">
+    <value>Fast mux (-c:v copy)</value>
+  </data>
+  <data name="_chkNoAudio.Text" xml:space="preserve">
+    <value>No audio</value>
+  </data>
+  <data name="_chkIncludeLowFps.Text" xml:space="preserve">
+    <value>Include low-frame-rate filler streams (≤ 5 fps)</value>
+  </data>
+  <data name="_lblDiskLimit.Text" xml:space="preserve">
+    <value>Disk limit (%):</value>
+  </data>
+  <data name="_numDiskLimit.AccessibleName" xml:space="preserve">
+    <value>Disk usage limit percentage</value>
+  </data>
+  <data name="_btnStart.Text" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="_btnStop.Text" xml:space="preserve">
+    <value>Stop queue</value>
+  </data>
+  <data name="_btnRemove.Text" xml:space="preserve">
+    <value>Remove selected</value>
+  </data>
+  <data name="_btnRetryFailed.Text" xml:space="preserve">
+    <value>Retry failed/cancelled</value>
+  </data>
+  <data name="_btnClearDone.Text" xml:space="preserve">
+    <value>Clear completed</value>
+  </data>
+  <data name="_btnClearAll.Text" xml:space="preserve">
+    <value>Clear queue</value>
+  </data>
+  <data name="_lblSummary.Text" xml:space="preserve">
+    <value>Progress: 0 / 0</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Batch Export Queue (MP4)</value>
+  </data>
+  <data name="_btnSaveList.Text" xml:space="preserve">
+    <value>Save list...</value>
+  </data>
+  <data name="_btnLoadList.Text" xml:space="preserve">
+    <value>Load list...</value>
+  </data>
+</root>

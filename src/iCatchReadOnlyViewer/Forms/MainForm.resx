@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_btnOpenImg.Text" xml:space="preserve">
+    <value>開啟 .img / .json / .tsv</value>
+  </data>
+  <data name="_btnOpenMp4Dir.Text" xml:space="preserve">
+    <value>開啟 MP4 資料夾...</value>
+  </data>
+  <data name="_btnWinDisk.Text" xml:space="preserve">
+    <value>Windows 實體硬碟...</value>
+  </data>
+  <data name="_btnSshDisk.Text" xml:space="preserve">
+    <value>SSH 遠端磁碟...</value>
+  </data>
+  <data name="_btnDisconnect.Text" xml:space="preserve">
+    <value>中斷連線</value>
+  </data>
+  <data name="_btnRecent.Text" xml:space="preserve">
+    <value>最近開啟 ▾</value>
+  </data>
+  <data name="_lblSource.AccessibleName" xml:space="preserve">
+    <value>目前資料來源</value>
+  </data>
+  <data name="_lblSource.Text" xml:space="preserve">
+    <value>未載入來源</value>
+  </data>
+  <data name="_btnScanGap.Text" xml:space="preserve">
+    <value>掃描無索引區段</value>
+  </data>
+  <data name="_btnCancelScan.Text" xml:space="preserve">
+    <value>中斷掃描</value>
+  </data>
+  <data name="_btnSaveIndex.Text" xml:space="preserve">
+    <value>匯出虛擬索引 JSON</value>
+  </data>
+  <data name="_btnExport.Text" xml:space="preserve">
+    <value>匯出此小時 MP4</value>
+  </data>
+  <data name="_btnExportQueue.Text" xml:space="preserve">
+    <value>匯出佇列...</value>
+  </data>
+  <data name="_btnStop.Text" xml:space="preserve">
+    <value>停止串流</value>
+  </data>
+  <data name="_btnGrid.Text" xml:space="preserve">
+    <value>多格 Grid</value>
+  </data>
+  <data name="_btnToggleSidebar.Text" xml:space="preserve">
+    <value>隱藏側欄</value>
+  </data>
+  <data name="_lblTheme.Text" xml:space="preserve">
+    <value>主題:</value>
+  </data>
+  <data name="_cmbTheme.AccessibleName" xml:space="preserve">
+    <value>介面主題</value>
+  </data>
+  <data name="_lblJumpCaption.Text" xml:space="preserve">
+    <value>台北時間:</value>
+  </data>
+  <data name="_dtpJump.AccessibleName" xml:space="preserve">
+    <value>台北時間搜尋</value>
+  </data>
+  <data name="_btnJump.Text" xml:space="preserve">
+    <value>定位播放</value>
+  </data>
+  <data name="_btnPauseResume.Text" xml:space="preserve">
+    <value>全部暫停</value>
+  </data>
+  <data name="_lblRateCaption.Text" xml:space="preserve">
+    <value>倍速:</value>
+  </data>
+  <data name="_cmbRate.AccessibleName" xml:space="preserve">
+    <value>播放倍速</value>
+  </data>
+  <data name="_lblAudioCaption.Text" xml:space="preserve">
+    <value>音訊:</value>
+  </data>
+  <data name="_cmbAudio.AccessibleName" xml:space="preserve">
+    <value>預覽音訊來源</value>
+  </data>
+  <data name="_lblQualityCaption.Text" xml:space="preserve">
+    <value>畫質:</value>
+  </data>
+  <data name="_cmbStreamPolicy.AccessibleName" xml:space="preserve">
+    <value>雙流畫質策略</value>
+  </data>
+  <data name="_chkSoloZoom.AccessibleName" xml:space="preserve">
+    <value>放大時只播放目前單一攝影機</value>
+  </data>
+  <data name="_chkSoloZoom.Text" xml:space="preserve">
+    <value>放大僅播單路</value>
+  </data>
+  <data name="_lblSeekCaption.Text" xml:space="preserve">
+    <value>進度:</value>
+  </data>
+  <data name="_seekBar.AccessibleName" xml:space="preserve">
+    <value>時段內播放進度</value>
+  </data>
+  <data name="_lblWeekday0.Text" xml:space="preserve">
+    <value>日</value>
+  </data>
+  <data name="_lblWeekday1.Text" xml:space="preserve">
+    <value>一</value>
+  </data>
+  <data name="_lblWeekday2.Text" xml:space="preserve">
+    <value>二</value>
+  </data>
+  <data name="_lblWeekday3.Text" xml:space="preserve">
+    <value>三</value>
+  </data>
+  <data name="_lblWeekday4.Text" xml:space="preserve">
+    <value>四</value>
+  </data>
+  <data name="_lblWeekday5.Text" xml:space="preserve">
+    <value>五</value>
+  </data>
+  <data name="_lblWeekday6.Text" xml:space="preserve">
+    <value>六</value>
+  </data>
+  <data name="_hoursPanel.AccessibleName" xml:space="preserve">
+    <value>24 小時錄影時段清單</value>
+  </data>
+  <data name="_lblEventsTitle.Text" xml:space="preserve">
+    <value>本小時事件片段</value>
+  </data>
+  <data name="_grid.AccessibleName" xml:space="preserve">
+    <value>多攝影機播放區</value>
+  </data>
+  <data name="_lblStatus.Text" xml:space="preserve">
+    <value>請先透過 SSH 連線或開啟 .img 映像檔。</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>iCATCH DVR 唯讀檢視器（非官方）</value>
+  </data>
+  <data name="_lblLanguage.Text" xml:space="preserve">
+    <value>語言:</value>
+  </data>
+  <data name="_cmbTheme.Size" type="System.Drawing.Size, System.Drawing" xml:space="preserve">
+    <value>92, 22</value>
+  </data>
+  <data name="_lblWeekday0.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 0, 3, 0</value>
+  </data>
+  <data name="_lblWeekday1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 0, 3, 0</value>
+  </data>
+  <data name="_lblWeekday2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 0, 3, 0</value>
+  </data>
+  <data name="_lblWeekday3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 0, 3, 0</value>
+  </data>
+  <data name="_lblWeekday4.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 0, 3, 0</value>
+  </data>
+  <data name="_lblWeekday5.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 0, 3, 0</value>
+  </data>
+  <data name="_lblWeekday6.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 0, 3, 0</value>
+  </data>
+  <data name="_btnFfmpeg.Text" xml:space="preserve">
+    <value>FFmpeg 設定...</value>
+  </data>
+  <data name="_cmbLanguage.Size" type="System.Drawing.Size, System.Drawing" xml:space="preserve">
+    <value>160, 22</value>
+  </data>
+  <data name="_cmbStreamPolicy.Size" type="System.Drawing.Size, System.Drawing" xml:space="preserve">
+    <value>235, 22</value>
+  </data>
+  <data name="$this.Icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\icatch-dvr.ico;System.Drawing.Icon, System.Drawing</value>
+  </data>
+</root>

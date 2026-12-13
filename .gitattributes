@@ -1,0 +1,19 @@
+* text=auto
+*.cs      text eol=crlf diff=csharp
+*.csproj  text eol=crlf
+*.slnx    text eol=crlf
+*.resx    text eol=crlf
+*.manifest text eol=crlf
+*.md      text eol=lf
+*.txt     text eol=lf
+*.py      text eol=lf
+*.pubxml  text eol=crlf
+.editorconfig text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+LICENSE   text eol=lf
+*.linq    text eol=crlf
+*.dll binary
+*.exe binary
+*.png binary
+*.ico binary

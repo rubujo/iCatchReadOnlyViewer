@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_btnOpenImg.Text" xml:space="preserve">
+    <value>Open .img / .json / .tsv</value>
+  </data>
+  <data name="_btnOpenMp4Dir.Text" xml:space="preserve">
+    <value>Open MP4 folder...</value>
+  </data>
+  <data name="_btnWinDisk.Text" xml:space="preserve">
+    <value>Windows physical disk...</value>
+  </data>
+  <data name="_btnSshDisk.Text" xml:space="preserve">
+    <value>SSH remote disk...</value>
+  </data>
+  <data name="_btnDisconnect.Text" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="_btnRecent.Text" xml:space="preserve">
+    <value>Recent ▾</value>
+  </data>
+  <data name="_lblSource.AccessibleName" xml:space="preserve">
+    <value>Current data source</value>
+  </data>
+  <data name="_lblSource.Text" xml:space="preserve">
+    <value>No source loaded</value>
+  </data>
+  <data name="_btnScanGap.Text" xml:space="preserve">
+    <value>Scan unindexed regions</value>
+  </data>
+  <data name="_btnCancelScan.Text" xml:space="preserve">
+    <value>Cancel scan</value>
+  </data>
+  <data name="_btnSaveIndex.Text" xml:space="preserve">
+    <value>Export virtual index JSON</value>
+  </data>
+  <data name="_btnExport.Text" xml:space="preserve">
+    <value>Export this hour as MP4</value>
+  </data>
+  <data name="_btnExportQueue.Text" xml:space="preserve">
+    <value>Export queue...</value>
+  </data>
+  <data name="_btnStop.Text" xml:space="preserve">
+    <value>Stop streaming</value>
+  </data>
+  <data name="_btnGrid.Text" xml:space="preserve">
+    <value>Multi-view grid</value>
+  </data>
+  <data name="_btnToggleSidebar.Text" xml:space="preserve">
+    <value>Hide sidebar</value>
+  </data>
+  <data name="_lblTheme.Text" xml:space="preserve">
+    <value>Theme:</value>
+  </data>
+  <data name="_cmbTheme.AccessibleName" xml:space="preserve">
+    <value>Interface theme</value>
+  </data>
+  <data name="_lblJumpCaption.Text" xml:space="preserve">
+    <value>Taipei time:</value>
+  </data>
+  <data name="_dtpJump.AccessibleName" xml:space="preserve">
+    <value>Taipei time search</value>
+  </data>
+  <data name="_btnJump.Text" xml:space="preserve">
+    <value>Seek and play</value>
+  </data>
+  <data name="_btnPauseResume.Text" xml:space="preserve">
+    <value>Pause all</value>
+  </data>
+  <data name="_lblRateCaption.Text" xml:space="preserve">
+    <value>Speed:</value>
+  </data>
+  <data name="_cmbRate.AccessibleName" xml:space="preserve">
+    <value>Playback speed</value>
+  </data>
+  <data name="_lblAudioCaption.Text" xml:space="preserve">
+    <value>Audio:</value>
+  </data>
+  <data name="_cmbAudio.AccessibleName" xml:space="preserve">
+    <value>Preview audio source</value>
+  </data>
+  <data name="_lblQualityCaption.Text" xml:space="preserve">
+    <value>Quality:</value>
+  </data>
+  <data name="_cmbStreamPolicy.AccessibleName" xml:space="preserve">
+    <value>Dual-stream quality policy</value>
+  </data>
+  <data name="_chkSoloZoom.AccessibleName" xml:space="preserve">
+    <value>Play only the zoomed camera while zoomed</value>
+  </data>
+  <data name="_chkSoloZoom.Text" xml:space="preserve">
+    <value>Zoom plays one camera</value>
+  </data>
+  <data name="_lblSeekCaption.Text" xml:space="preserve">
+    <value>Position:</value>
+  </data>
+  <data name="_seekBar.AccessibleName" xml:space="preserve">
+    <value>Playback position within the hour</value>
+  </data>
+  <data name="_lblWeekday0.Text" xml:space="preserve">
+    <value>Su</value>
+  </data>
+  <data name="_lblWeekday1.Text" xml:space="preserve">
+    <value>Mo</value>
+  </data>
+  <data name="_lblWeekday2.Text" xml:space="preserve">
+    <value>Tu</value>
+  </data>
+  <data name="_lblWeekday3.Text" xml:space="preserve">
+    <value>We</value>
+  </data>
+  <data name="_lblWeekday4.Text" xml:space="preserve">
+    <value>Th</value>
+  </data>
+  <data name="_lblWeekday5.Text" xml:space="preserve">
+    <value>Fr</value>
+  </data>
+  <data name="_lblWeekday6.Text" xml:space="preserve">
+    <value>Sa</value>
+  </data>
+  <data name="_hoursPanel.AccessibleName" xml:space="preserve">
+    <value>24-hour recording slot list</value>
+  </data>
+  <data name="_lblEventsTitle.Text" xml:space="preserve">
+    <value>Event clips this hour</value>
+  </data>
+  <data name="_grid.AccessibleName" xml:space="preserve">
+    <value>Multi-camera playback area</value>
+  </data>
+  <data name="_lblStatus.Text" xml:space="preserve">
+    <value>Connect via SSH or open an .img disk image first.</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>iCATCH DVR Read-Only Viewer (Unofficial)</value>
+  </data>
+  <data name="_lblLanguage.Text" xml:space="preserve">
+    <value>Language:</value>
+  </data>
+  <data name="_cmbTheme.Size" type="System.Drawing.Size, System.Drawing" xml:space="preserve">
+    <value>130, 22</value>
+  </data>
+  <data name="_lblWeekday0.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="_lblWeekday1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="_lblWeekday2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="_lblWeekday3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="_lblWeekday4.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="_lblWeekday5.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="_lblWeekday6.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="_btnFfmpeg.Text" xml:space="preserve">
+    <value>FFmpeg settings...</value>
+  </data>
+  <data name="_cmbLanguage.Size" type="System.Drawing.Size, System.Drawing" xml:space="preserve">
+    <value>240, 22</value>
+  </data>
+  <data name="_cmbStreamPolicy.Size" type="System.Drawing.Size, System.Drawing" xml:space="preserve">
+    <value>395, 22</value>
+  </data>
+</root>

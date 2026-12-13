@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_listView.AccessibleName" xml:space="preserve">
+    <value>匯出佇列清單</value>
+  </data>
+  <data name="_colRange.Text" xml:space="preserve">
+    <value>時段 / 範圍</value>
+  </data>
+  <data name="_colStatus.Text" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="_colDetail.Text" xml:space="preserve">
+    <value>進度 / 訊息</value>
+  </data>
+  <data name="_colOutputDir.Text" xml:space="preserve">
+    <value>輸出資料夾</value>
+  </data>
+  <data name="_lblFrom.Text" xml:space="preserve">
+    <value>起:</value>
+  </data>
+  <data name="_dtpFrom.AccessibleName" xml:space="preserve">
+    <value>起始台北時間</value>
+  </data>
+  <data name="_lblTo.Text" xml:space="preserve">
+    <value>訖:</value>
+  </data>
+  <data name="_dtpTo.AccessibleName" xml:space="preserve">
+    <value>結束台北時間</value>
+  </data>
+  <data name="_btnAddRange.Text" xml:space="preserve">
+    <value>加入區間</value>
+  </data>
+  <data name="_btnAddCurrent.Text" xml:space="preserve">
+    <value>+ 加入目前時段</value>
+  </data>
+  <data name="_btnAddAllDetected.Text" xml:space="preserve">
+    <value>+ 載入全部已偵測</value>
+  </data>
+  <data name="_btnAddUnindexedOnly.Text" xml:space="preserve">
+    <value>+ 僅載入未索引/補回</value>
+  </data>
+  <data name="_lblOutputDir.Text" xml:space="preserve">
+    <value>輸出資料夾:</value>
+  </data>
+  <data name="_txtOutputDir.AccessibleName" xml:space="preserve">
+    <value>輸出資料夾</value>
+  </data>
+  <data name="_btnBrowse.Text" xml:space="preserve">
+    <value>瀏覽...</value>
+  </data>
+  <data name="_btnApplyOutDir.Text" xml:space="preserve">
+    <value>套用至佇列</value>
+  </data>
+  <data name="_chkFastCopy.Text" xml:space="preserve">
+    <value>快速封裝 (-c:v copy)</value>
+  </data>
+  <data name="_chkNoAudio.Text" xml:space="preserve">
+    <value>不含音訊 (no-audio)</value>
+  </data>
+  <data name="_chkIncludeLowFps.Text" xml:space="preserve">
+    <value>包含低幀率填充串流 (≤ 5 fps)</value>
+  </data>
+  <data name="_lblDiskLimit.Text" xml:space="preserve">
+    <value>磁碟使用上限 (%):</value>
+  </data>
+  <data name="_numDiskLimit.AccessibleName" xml:space="preserve">
+    <value>磁碟使用率上限百分比</value>
+  </data>
+  <data name="_btnStart.Text" xml:space="preserve">
+    <value>開始執行</value>
+  </data>
+  <data name="_btnStop.Text" xml:space="preserve">
+    <value>停止佇列</value>
+  </data>
+  <data name="_btnRemove.Text" xml:space="preserve">
+    <value>移除選取</value>
+  </data>
+  <data name="_btnRetryFailed.Text" xml:space="preserve">
+    <value>重試失敗/已取消</value>
+  </data>
+  <data name="_btnClearDone.Text" xml:space="preserve">
+    <value>清除已完成</value>
+  </data>
+  <data name="_btnClearAll.Text" xml:space="preserve">
+    <value>清空佇列</value>
+  </data>
+  <data name="_lblSummary.Text" xml:space="preserve">
+    <value>進度: 0 / 0</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>批次匯出佇列 (MP4)</value>
+  </data>
+  <data name="_btnSaveList.Text" xml:space="preserve">
+    <value>匯出清單...</value>
+  </data>
+  <data name="_btnLoadList.Text" xml:space="preserve">
+    <value>匯入清單...</value>
+  </data>
+  <data name="$this.Icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\icatch-dvr.ico;System.Drawing.Icon, System.Drawing</value>
+  </data>
+</root>
