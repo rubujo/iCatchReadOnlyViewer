@@ -25,7 +25,7 @@ Windows 10 / 11（x64）桌面程式，.NET 11 + WinForms，介面語言為正�
 
 - **來源**：`.img` 映像、`.json` 虛擬索引（小時 → 位移，可在程式內匯出）、`.tsv` 全碟掃描結果（`candidates.tsv`，補回索引缺少的小時）、MP4 資料夾、Windows 實體硬碟（需系統管理員）、SSH 遠端磁碟（需先把該碟設為唯讀）。
 - **瀏覽與播放**：月曆選日期、依小時選時段、多格同步播放（依鏡頭數自動排列）、放大單路、倍速、跳轉時間（台北時間）、事件片段清單。
-- **匯出**：整小時或指定區間輸出 MP4；快速封裝（不重新編碼）或重新編碼；可含或不含音訊；可略過低幀率填充串流。
+- **匯出**：整小時或指定區間輸出 MP4；快速封裝（不重新編碼）或重新編碼；可含或不含音訊；可略過低影格率填充串流。
 - **批次匯出佇列**：多段排程、磁碟使用率上限保護；佇列可存成清單檔再匯入。個別片段殘缺無法解碼時會略過並在結果中列出。
 - **FFmpeg 設定**：自動偵測（程式資料夾、PATH、winget），也可手動指定。
 - 主題：跟隨系統 / 淺色 / 深色。支援高 DPI（PerMonitorV2）。
@@ -108,7 +108,7 @@ dotnet test iCatchReadOnlyViewer.slnx -c Release
 dotnet run --project src/iCatchReadOnlyViewer -c Release
 ```
 
-發佈（自含 + ReadyToRun，輸出到 `artifacts/publish/win-x64/`）：
+發布（自含 + ReadyToRun，輸出到 `artifacts/publish/win-x64/`）：
 
 ```powershell
 dotnet publish src/iCatchReadOnlyViewer/iCatchReadOnlyViewer.csproj -p:PublishProfile=win-x64-scd-r2r

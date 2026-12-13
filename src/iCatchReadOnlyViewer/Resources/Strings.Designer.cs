@@ -943,7 +943,7 @@ namespace iCatchReadOnlyViewer.Resources {
         }
         
         /// <summary>
-        ///   查詢類似 一律流暢子碼流 的當地語系化字串。
+        ///   查詢類似 一律流暢子串流 的當地語系化字串。
         /// </summary>
         public static string Policy_Low {
             get {

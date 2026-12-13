@@ -37,7 +37,7 @@
     <value>不含音訊 (no-audio，僅保留影像、加快封裝)</value>
   </data>
   <data name="_chkIncludeLowFps.Text" xml:space="preserve">
-    <value>包含低幀率填充串流 (≤ 5 fps)</value>
+    <value>包含低影格率填充串流 (≤ 5 fps)</value>
   </data>
   <data name="_lblDiskLimit.Text" xml:space="preserve">
     <value>磁碟使用率上限 (%, 100=不限制)：</value>

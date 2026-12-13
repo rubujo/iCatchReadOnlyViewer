@@ -822,7 +822,7 @@
     <value>一律高畫質主流</value>
   </data>
   <data name="Policy_Low" xml:space="preserve">
-    <value>一律流暢子碼流</value>
+    <value>一律流暢子串流</value>
   </data>
   <data name="Auth_Auto" xml:space="preserve">
     <value>自動 (金鑰 / 密碼)</value>
