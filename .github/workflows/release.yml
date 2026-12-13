@@ -1,7 +1,7 @@
 name: Release
 
-# 推送 vX.Y.Z 標籤時建置、測試、發布，並建立「草稿」Release。
-# 草稿不會公開；請到 GitHub 的 Releases 頁面檢查附件與說明後，自行按下 Publish。
+# 推送 vX.Y.Z 標籤時建置、測試、發布，並自動建立「公開」的 Release。
+# 建置、測試或授權檢查（GPL 外掛、.pdb、授權文件、版本一致）任何一步失敗都不會發布。
 on:
   push:
     tags: ['v[0-9]+.[0-9]+.[0-9]+']
@@ -79,13 +79,13 @@ jobs:
           "$hash  $name.zip" | Out-File "dist/SHA256SUMS.txt" -Encoding ascii
           Get-Content dist/SHA256SUMS.txt
 
-      - name: Create draft release
+      - name: Create release
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create $env:TAG `
-            --draft --verify-tag `
+            --verify-tag `
             --title "iCatchReadOnlyViewer $($env:TAG) (unofficial)" `
             --notes-file .github/release-notes.md --generate-notes `
             dist/*.zip dist/SHA256SUMS.txt
